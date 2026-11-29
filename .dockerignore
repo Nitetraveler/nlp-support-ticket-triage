@@ -1,0 +1,14 @@
+.venv
+.git
+data
+evidence
+reports
+portfolio
+docs
+__pycache__
+**/__pycache__
+*.log
+*.pid
+answers.txt
+.env
+.env.*

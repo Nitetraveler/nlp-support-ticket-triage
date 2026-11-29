@@ -1,0 +1,1 @@
+{"category":"technical","confidence":0.893,"entities":[{"label":"DEVICE","text":"SmartHub X2","start":3,"end":14},{"label":"ERROR_CODE","text":"E-503","start":27,"end":32}],"sentiment":{"label":"NEGATIVE","score":0.999},"priority":"high"}

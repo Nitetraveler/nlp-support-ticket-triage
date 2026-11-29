@@ -1,0 +1,340 @@
+========== PRESERVE ORIGINAL BUILD EVIDENCE ==========
+
+========== PATCH DOCKER DEPENDENCY INSTALLATION ==========
+PASS: Docker dependency installation patched
+
+========== REVIEW DOCKERFILE ==========
+FROM python:3.10-slim-bookworm
+
+LABEL org.opencontainers.image.title="Northwind Ticket Triage API" \
+      org.opencontainers.image.authors="Tariq Hussain" \
+      org.opencontainers.image.version="1.0"
+
+ENV PIP_NO_CACHE_DIR=1 \
+    PYTHONUNBUFFERED=1 \
+    HF_HUB_OFFLINE=1 \
+    TRANSFORMERS_OFFLINE=1 \
+    MODEL_DIR=/app/models \
+    OMP_NUM_THREADS=2 \
+    MKL_NUM_THREADS=2 \
+    OPENBLAS_NUM_THREADS=2 \
+    TOKENIZERS_PARALLELISM=false
+
+WORKDIR /app
+
+COPY requirements-api.txt .
+
+RUN python -m pip install --upgrade pip==24.3.1 \
+ && python -m pip install --index-url https://pypi.org/simple \
+    filelock typing-extensions sympy==1.13.1 networkx jinja2 fsspec \
+ && python -m pip install --no-deps torch==2.2.2+cpu \
+    --index-url https://download.pytorch.org/whl/cpu \
+ && python -m pip install --index-url https://pypi.org/simple \
+    -r requirements-api.txt \
+ && python -m pip check
+
+COPY app.py .
+COPY models/ models/
+
+RUN useradd --create-home appuser \
+ && chown -R appuser /app
+
+USER appuser
+
+EXPOSE 8000
+
+CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]
+
+========== REBUILD PRODUCTION IMAGE ==========
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.13kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.10-slim-bookworm
+#2 DONE 0.2s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 151B done
+#3 DONE 0.0s
+
+#4 [1/7] FROM docker.io/library/python:3.10-slim-bookworm@sha256:5be5aaecb962a41567bc8041f1e9e3432cb085b037fe057f9a562630b2e4b370
+#4 resolve docker.io/library/python:3.10-slim-bookworm@sha256:5be5aaecb962a41567bc8041f1e9e3432cb085b037fe057f9a562630b2e4b370 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 2.36kB done
+#5 DONE 0.0s
+
+#6 [2/7] WORKDIR /app
+#6 CACHED
+
+#7 [3/7] COPY requirements-api.txt .
+#7 CACHED
+
+#8 [4/7] RUN python -m pip install --upgrade pip==24.3.1  && python -m pip install --index-url https://pypi.org/simple     filelock typing-extensions sympy==1.13.1 networkx jinja2 fsspec  && python -m pip install --no-deps torch==2.2.2+cpu     --index-url https://download.pytorch.org/whl/cpu  && python -m pip install --index-url https://pypi.org/simple     -r requirements-api.txt  && python -m pip check
+#8 2.925 Collecting pip==24.3.1
+#8 2.978   Downloading pip-24.3.1-py3-none-any.whl (1.8 MB)
+#8 3.028      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 41.9 MB/s eta 0:00:00
+#8 3.102 Installing collected packages: pip
+#8 3.102   Attempting uninstall: pip
+#8 3.103     Found existing installation: pip 23.0.1
+#8 3.285     Uninstalling pip-23.0.1:
+#8 3.451       Successfully uninstalled pip-23.0.1
+#8 4.514 Successfully installed pip-24.3.1
+#8 4.515 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#8 5.441 Collecting filelock
+#8 5.494   Downloading filelock-4.1.0-py3-none-any.whl.metadata (2.0 kB)
+#8 5.520 Collecting typing-extensions
+#8 5.524   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#8 5.569 Collecting sympy==1.13.1
+#8 5.573   Downloading sympy-1.13.1-py3-none-any.whl.metadata (12 kB)
+#8 5.608 Collecting networkx
+#8 5.612   Downloading networkx-3.4.2-py3-none-any.whl.metadata (6.3 kB)
+#8 5.638 Collecting jinja2
+#8 5.642   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#8 5.681 Collecting fsspec
+#8 5.685   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+#8 5.750 Collecting mpmath<1.4,>=1.1.0 (from sympy==1.13.1)
+#8 5.754   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+#8 5.848 Collecting MarkupSafe>=2.0 (from jinja2)
+#8 5.852   Downloading markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#8 5.859 Downloading sympy-1.13.1-py3-none-any.whl (6.2 MB)
+#8 5.890    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 321.1 MB/s eta 0:00:00
+#8 5.893 Downloading filelock-4.1.0-py3-none-any.whl (133 kB)
+#8 5.897 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#8 5.900 Downloading networkx-3.4.2-py3-none-any.whl (1.7 MB)
+#8 5.908    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 413.1 MB/s eta 0:00:00
+#8 5.911 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#8 5.915 Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+#8 5.919 Downloading markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (20 kB)
+#8 5.923 Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+#8 5.927    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 540.4 MB/s eta 0:00:00
+#8 6.082 Installing collected packages: mpmath, typing-extensions, sympy, networkx, MarkupSafe, fsspec, filelock, jinja2
+#8 15.27 Successfully installed MarkupSafe-3.0.4 filelock-4.1.0 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.4.2 sympy-1.13.1 typing-extensions-4.16.0
+#8 15.28 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 15.45 
+#8 15.45 [notice] A new release of pip is available: 24.3.1 -> 26.3
+#8 15.45 [notice] To update, run: pip install --upgrade pip
+#8 16.04 Looking in indexes: https://download.pytorch.org/whl/cpu
+#8 16.29 Collecting torch==2.2.2+cpu
+#8 16.36   Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.2.2%2Bcpu-cp310-cp310-linux_x86_64.whl (186.8 MB)
+#8 16.83      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 186.8/186.8 MB 399.1 MB/s eta 0:00:00
+#8 17.51 Installing collected packages: torch
+#8 30.68 Successfully installed torch-2.2.2+cpu
+#8 30.68 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 32.10 Collecting numpy==1.26.4 (from -r requirements-api.txt (line 1))
+#8 32.16   Downloading numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+#8 32.39 Collecting scipy==1.11.4 (from -r requirements-api.txt (line 2))
+#8 32.39   Downloading scipy-1.11.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (60 kB)
+#8 32.59 Collecting scikit-learn==1.4.2 (from -r requirements-api.txt (line 3))
+#8 32.60   Downloading scikit_learn-1.4.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (11 kB)
+#8 32.63 Collecting joblib==1.4.2 (from -r requirements-api.txt (line 4))
+#8 32.63   Downloading joblib-1.4.2-py3-none-any.whl.metadata (5.4 kB)
+#8 32.84 Collecting spacy==3.7.4 (from -r requirements-api.txt (line 5))
+#8 32.85   Downloading spacy-3.7.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (27 kB)
+#8 32.96 Collecting transformers==4.40.2 (from -r requirements-api.txt (line 6))
+#8 32.96   Downloading transformers-4.40.2-py3-none-any.whl.metadata (137 kB)
+#8 33.37 Collecting huggingface_hub==0.23.4 (from -r requirements-api.txt (line 7))
+#8 33.37   Downloading huggingface_hub-0.23.4-py3-none-any.whl.metadata (12 kB)
+#8 33.54 Collecting fastapi==0.110.0 (from -r requirements-api.txt (line 8))
+#8 33.55   Downloading fastapi-0.110.0-py3-none-any.whl.metadata (25 kB)
+#8 33.66 Collecting uvicorn==0.29.0 (from -r requirements-api.txt (line 9))
+#8 33.66   Downloading uvicorn-0.29.0-py3-none-any.whl.metadata (6.3 kB)
+#8 33.87 Collecting pydantic==2.7.1 (from -r requirements-api.txt (line 10))
+#8 33.88   Downloading pydantic-2.7.1-py3-none-any.whl.metadata (107 kB)
+#8 33.92 Collecting threadpoolctl>=2.0.0 (from scikit-learn==1.4.2->-r requirements-api.txt (line 3))
+#8 33.93   Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+#8 33.95 Collecting spacy-legacy<3.1.0,>=3.0.11 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 33.95   Downloading spacy_legacy-3.0.12-py2.py3-none-any.whl.metadata (2.8 kB)
+#8 33.96 Collecting spacy-loggers<2.0.0,>=1.0.0 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 33.96   Downloading spacy_loggers-1.0.5-py3-none-any.whl.metadata (23 kB)
+#8 34.02 Collecting murmurhash<1.1.0,>=0.28.0 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 34.03   Downloading murmurhash-1.0.16-cp310-cp310-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl.metadata (2.3 kB)
+#8 34.08 Collecting cymem<2.1.0,>=2.0.2 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 34.08   Downloading cymem-2.0.16-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (9.7 kB)
+#8 34.15 Collecting preshed<3.1.0,>=3.0.2 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 34.15   Downloading preshed-3.0.15-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.3 kB)
+#8 34.38 Collecting thinc<8.3.0,>=8.2.2 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 34.39   Downloading thinc-8.2.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (15 kB)
+#8 34.42 Collecting wasabi<1.2.0,>=0.9.1 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 34.42   Downloading wasabi-1.1.3-py3-none-any.whl.metadata (28 kB)
+#8 34.57 Collecting srsly<3.0.0,>=2.4.3 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 34.58   Downloading srsly-2.5.6-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (20 kB)
+#8 34.60 Collecting catalogue<2.1.0,>=2.0.6 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 34.60   Downloading catalogue-2.0.10-py3-none-any.whl.metadata (14 kB)
+#8 34.61 Collecting weasel<0.4.0,>=0.1.0 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 34.62   Downloading weasel-0.3.4-py3-none-any.whl.metadata (4.7 kB)
+#8 34.66 Collecting typer<0.10.0,>=0.3.0 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 34.66   Downloading typer-0.9.4-py3-none-any.whl.metadata (14 kB)
+#8 34.70 Collecting smart-open<7.0.0,>=5.2.1 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 34.70   Downloading smart_open-6.4.0-py3-none-any.whl.metadata (21 kB)
+#8 34.79 Collecting tqdm<5.0.0,>=4.38.0 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 34.80   Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+#8 34.85 Collecting requests<3.0.0,>=2.13.0 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 34.85   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#8 34.87 Requirement already satisfied: jinja2 in /usr/local/lib/python3.10/site-packages (from spacy==3.7.4->-r requirements-api.txt (line 5)) (3.1.6)
+#8 34.87 Requirement already satisfied: setuptools in /usr/local/lib/python3.10/site-packages (from spacy==3.7.4->-r requirements-api.txt (line 5)) (79.0.1)
+#8 34.87 Requirement already satisfied: packaging>=20.0 in /usr/local/lib/python3.10/site-packages (from spacy==3.7.4->-r requirements-api.txt (line 5)) (26.3)
+#8 34.88 Collecting langcodes<4.0.0,>=3.2.0 (from spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 34.88   Downloading langcodes-3.5.1-py3-none-any.whl.metadata (30 kB)
+#8 34.90 Requirement already satisfied: filelock in /usr/local/lib/python3.10/site-packages (from transformers==4.40.2->-r requirements-api.txt (line 6)) (4.1.0)
+#8 34.99 Collecting pyyaml>=5.1 (from transformers==4.40.2->-r requirements-api.txt (line 6))
+#8 35.00   Downloading pyyaml-6.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#8 36.51 Collecting regex!=2019.12.17 (from transformers==4.40.2->-r requirements-api.txt (line 6))
+#8 36.51   Downloading regex-2026.9.29-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+#8 36.84 Collecting tokenizers<0.20,>=0.19 (from transformers==4.40.2->-r requirements-api.txt (line 6))
+#8 36.85   Downloading tokenizers-0.19.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.7 kB)
+#8 37.13 Collecting safetensors>=0.4.1 (from transformers==4.40.2->-r requirements-api.txt (line 6))
+#8 37.13   Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+#8 37.17 Requirement already satisfied: fsspec>=2023.5.0 in /usr/local/lib/python3.10/site-packages (from huggingface_hub==0.23.4->-r requirements-api.txt (line 7)) (2026.9.0)
+#8 37.19 Requirement already satisfied: typing-extensions>=3.7.4.3 in /usr/local/lib/python3.10/site-packages (from huggingface_hub==0.23.4->-r requirements-api.txt (line 7)) (4.16.0)
+#8 37.26 Collecting starlette<0.37.0,>=0.36.3 (from fastapi==0.110.0->-r requirements-api.txt (line 8))
+#8 37.27   Downloading starlette-0.36.3-py3-none-any.whl.metadata (5.9 kB)
+#8 37.30 Collecting click>=7.0 (from uvicorn==0.29.0->-r requirements-api.txt (line 9))
+#8 37.30   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#8 37.31 Collecting h11>=0.8 (from uvicorn==0.29.0->-r requirements-api.txt (line 9))
+#8 37.31   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#8 37.33 Collecting annotated-types>=0.4.0 (from pydantic==2.7.1->-r requirements-api.txt (line 10))
+#8 37.33   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#8 38.66 Collecting pydantic-core==2.18.2 (from pydantic==2.7.1->-r requirements-api.txt (line 10))
+#8 38.66   Downloading pydantic_core-2.18.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.5 kB)
+#8 38.95 Collecting charset_normalizer<4,>=2 (from requests<3.0.0,>=2.13.0->spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 38.95   Downloading charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+#8 38.97 Collecting idna<4,>=2.5 (from requests<3.0.0,>=2.13.0->spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 38.98   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#8 39.03 Collecting urllib3<3,>=1.26 (from requests<3.0.0,>=2.13.0->spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 39.04   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#8 39.07 Collecting certifi>=2023.5.7 (from requests<3.0.0,>=2.13.0->spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 39.07   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#8 39.12 Collecting anyio<5,>=3.4.0 (from starlette<0.37.0,>=0.36.3->fastapi==0.110.0->-r requirements-api.txt (line 8))
+#8 39.12   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#8 39.20 Collecting blis<0.8.0,>=0.7.8 (from thinc<8.3.0,>=8.2.2->spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 39.21   Downloading blis-0.7.11-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.4 kB)
+#8 39.24 Collecting confection<1.0.0,>=0.0.1 (from thinc<8.3.0,>=8.2.2->spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 39.24   Downloading confection-0.1.5-py3-none-any.whl.metadata (19 kB)
+#8 39.33 Collecting cloudpathlib<0.17.0,>=0.7.0 (from weasel<0.4.0,>=0.1.0->spacy==3.7.4->-r requirements-api.txt (line 5))
+#8 39.34   Downloading cloudpathlib-0.16.0-py3-none-any.whl.metadata (14 kB)
+#8 39.35 Requirement already satisfied: MarkupSafe>=2.0 in /usr/local/lib/python3.10/site-packages (from jinja2->spacy==3.7.4->-r requirements-api.txt (line 5)) (3.0.4)
+#8 39.53 Collecting exceptiongroup>=1.0.2 (from anyio<5,>=3.4.0->starlette<0.37.0,>=0.36.3->fastapi==0.110.0->-r requirements-api.txt (line 8))
+#8 39.54   Downloading exceptiongroup-1.3.2-py3-none-any.whl.metadata (7.1 kB)
+#8 39.59 Downloading numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.2 MB)
+#8 39.64    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.2/18.2 MB 432.4 MB/s eta 0:00:00
+#8 39.65 Downloading scipy-1.11.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (36.4 MB)
+#8 39.78    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 36.4/36.4 MB 286.2 MB/s eta 0:00:00
+#8 39.79 Downloading scikit_learn-1.4.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.1 MB)
+#8 39.83    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.1/12.1 MB 309.5 MB/s eta 0:00:00
+#8 39.83 Downloading joblib-1.4.2-py3-none-any.whl (301 kB)
+#8 39.84 Downloading spacy-3.7.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (6.6 MB)
+#8 39.86    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 431.2 MB/s eta 0:00:00
+#8 39.87 Downloading transformers-4.40.2-py3-none-any.whl (9.0 MB)
+#8 39.90    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.0/9.0 MB 350.3 MB/s eta 0:00:00
+#8 39.90 Downloading huggingface_hub-0.23.4-py3-none-any.whl (402 kB)
+#8 39.91 Downloading fastapi-0.110.0-py3-none-any.whl (92 kB)
+#8 39.91 Downloading uvicorn-0.29.0-py3-none-any.whl (60 kB)
+#8 39.92 Downloading pydantic-2.7.1-py3-none-any.whl (409 kB)
+#8 39.93 Downloading pydantic_core-2.18.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+#8 39.94    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 390.1 MB/s eta 0:00:00
+#8 39.94 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#8 39.94 Downloading catalogue-2.0.10-py3-none-any.whl (17 kB)
+#8 39.95 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#8 39.95 Downloading cymem-2.0.16-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (241 kB)
+#8 39.96 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#8 39.96 Downloading langcodes-3.5.1-py3-none-any.whl (183 kB)
+#8 39.96 Downloading murmurhash-1.0.16-cp310-cp310-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl (124 kB)
+#8 39.97 Downloading preshed-3.0.15-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (847 kB)
+#8 39.97    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 847.2/847.2 kB 285.9 MB/s eta 0:00:00
+#8 39.98 Downloading pyyaml-6.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (798 kB)
+#8 39.98    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 798.9/798.9 kB 583.4 MB/s eta 0:00:00
+#8 40.00 Downloading regex-2026.9.29-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (797 kB)
+#8 40.01    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 797.6/797.6 kB 115.9 MB/s eta 0:00:00
+#8 40.01 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#8 40.01 Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+#8 40.02 Downloading smart_open-6.4.0-py3-none-any.whl (57 kB)
+#8 40.02 Downloading spacy_legacy-3.0.12-py2.py3-none-any.whl (29 kB)
+#8 40.03 Downloading spacy_loggers-1.0.5-py3-none-any.whl (22 kB)
+#8 40.03 Downloading srsly-2.5.6-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.2 MB)
+#8 40.04    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 452.8 MB/s eta 0:00:00
+#8 40.04 Downloading starlette-0.36.3-py3-none-any.whl (71 kB)
+#8 40.06 Downloading thinc-8.2.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (922 kB)
+#8 40.06    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 922.4/922.4 kB 579.4 MB/s eta 0:00:00
+#8 40.07 Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+#8 40.07 Downloading tokenizers-0.19.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.6 MB)
+#8 40.09    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.6/3.6 MB 361.5 MB/s eta 0:00:00
+#8 40.09 Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+#8 40.10 Downloading typer-0.9.4-py3-none-any.whl (45 kB)
+#8 40.10 Downloading wasabi-1.1.3-py3-none-any.whl (27 kB)
+#8 40.10 Downloading weasel-0.3.4-py3-none-any.whl (50 kB)
+#8 40.11 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#8 40.11 Downloading blis-0.7.11-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (10.2 MB)
+#8 40.15    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.2/10.2 MB 274.1 MB/s eta 0:00:00
+#8 40.16 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#8 40.16 Downloading charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+#8 40.16 Downloading cloudpathlib-0.16.0-py3-none-any.whl (45 kB)
+#8 40.17 Downloading confection-0.1.5-py3-none-any.whl (35 kB)
+#8 40.17 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#8 40.18 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#8 40.18 Downloading exceptiongroup-1.3.2-py3-none-any.whl (16 kB)
+#8 41.04 Installing collected packages: wasabi, urllib3, tqdm, threadpoolctl, spacy-loggers, spacy-legacy, smart-open, safetensors, regex, pyyaml, pydantic-core, numpy, murmurhash, langcodes, joblib, idna, h11, exceptiongroup, cymem, cloudpathlib, click, charset_normalizer, certifi, catalogue, annotated-types, uvicorn, typer, srsly, scipy, requests, pydantic, preshed, blis, anyio, starlette, scikit-learn, huggingface_hub, confection, weasel, tokenizers, thinc, fastapi, transformers, spacy
+#8 60.77 Successfully installed annotated-types-0.8.0 anyio-4.16.0 blis-0.7.11 catalogue-2.0.10 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 cloudpathlib-0.16.0 confection-0.1.5 cymem-2.0.16 exceptiongroup-1.3.2 fastapi-0.110.0 h11-0.16.0 huggingface_hub-0.23.4 idna-3.20 joblib-1.4.2 langcodes-3.5.1 murmurhash-1.0.16 numpy-1.26.4 preshed-3.0.15 pydantic-2.7.1 pydantic-core-2.18.2 pyyaml-6.0.4 regex-2026.9.29 requests-2.34.2 safetensors-0.8.0 scikit-learn-1.4.2 scipy-1.11.4 smart-open-6.4.0 spacy-3.7.4 spacy-legacy-3.0.12 spacy-loggers-1.0.5 srsly-2.5.6 starlette-0.36.3 thinc-8.2.5 threadpoolctl-3.8.0 tokenizers-0.19.1 tqdm-4.70.1 transformers-4.40.2 typer-0.9.4 urllib3-2.8.0 uvicorn-0.29.0 wasabi-1.1.3 weasel-0.3.4
+#8 60.77 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 60.94 
+#8 60.94 [notice] A new release of pip is available: 24.3.1 -> 26.3
+#8 60.94 [notice] To update, run: pip install --upgrade pip
+#8 63.27 No broken requirements found.
+#8 DONE 64.0s
+
+#9 [5/7] COPY app.py .
+#9 DONE 0.3s
+
+#10 [6/7] COPY models/ models/
+#10 DONE 4.2s
+
+#11 [7/7] RUN useradd --create-home appuser  && chown -R appuser /app
+#11 DONE 2.8s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 100.1s done
+#12 exporting manifest sha256:efa55041f60ee04c4234ae53d98904c3ae35bde408aa13d6896362706730d08b 0.0s done
+#12 exporting config sha256:b2d1b0cf8dbbcdaab824f93d8241c82eeb8beba10036f54af330b44008e76ddf 0.0s done
+#12 exporting attestation manifest sha256:70f218ddf862fbc7cca8b90eefa7ed08d0d9adc3edc68753a8e44e028b48eb96 0.0s done
+#12 exporting manifest list sha256:154d2ed8f1a0f86f10d17280c553f6396e3713ed1cbe3eefa65c1b2b9aac8e31
+#12 exporting manifest list sha256:154d2ed8f1a0f86f10d17280c553f6396e3713ed1cbe3eefa65c1b2b9aac8e31 0.0s done
+#12 naming to docker.io/library/ticket-nlp-api:1.0 done
+#12 unpacking to docker.io/library/ticket-nlp-api:1.0
+#12 unpacking to docker.io/library/ticket-nlp-api:1.0 29.1s done
+#12 DONE 129.4s
+
+========== VERIFY BUILT IMAGE ==========
+Image=sha256:154d2ed8f1a0f86f10d17280c553f6396e3713ed1cbe3eefa65c1b2b9aac8e31 Size=2928687026 User=appuser
+PASS: Production image exists
+PASS: Non-root image configuration
+
+========== VERIFY CONTAINER DEPENDENCIES ==========
+Python: 3.10.22 (main, Oct  6 2026, 02:06:23) [GCC 12.2.0]
+PyTorch: 2.2.2+cpu
+Scikit-learn: 1.4.2
+spaCy: 3.7.4
+Transformers: 4.40.2
+PASS: All container dependencies
+
+========== OFFLINE MODEL LOADING TEST ==========
+{'category': 'shipping', 'confidence': 0.909, 'entities': [{'label': 'ORDER_ID', 'text': 'ORD-583920', 'start': 14, 'end': 24}, {'label': 'DEVICE', 'text': 'HomeCam Pro', 'start': 49, 'end': 60}], 'sentiment': {'label': 'NEGATIVE', 'score': 1.0}, 'priority': 'high'}
+PASS: All three production models loaded
+PASS: Inference without network access
+PASS: Python 3.10 container model compatibility
+
+========== RECORD BUILD RECOVERY ==========
+
+IMAGE                ID             DISK USAGE   CONTENT SIZE   EXTRA
+hello-world:latest   1e4c05b897a7       25.9kB         9.49kB        
+ticket-nlp-api:1.0   154d2ed8f1a0       2.93GB          916MB        
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       1.2Gi       676Mi        15Mi       2.2Gi       2.5Gi
+Swap:          4.0Gi       548Mi       3.5Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   29G   20G  8.5G  70% /
+
+========== DOCKER BUILD RECOVERY ALL PASSED ==========

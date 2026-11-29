@@ -1,0 +1,28 @@
+{
+  "threshold": 0.9,
+  "pair_count": 2180,
+  "conflicting_pairs": 126,
+  "examples": [
+    {
+      "score": 0.9292194631699869,
+      "category_a": "shipping",
+      "category_b": "billing",
+      "text_a": "URGENT: My credit card was billed $103.00 but my subscription plan should be cheaper. Why is the invoice wrong?",
+      "text_b": "URGENT: My credit card was billed $78.99 but my subscription plan should be cheaper. Why is the invoice wrong? Regards."
+    },
+    {
+      "score": 0.9304432865502719,
+      "category_a": "shipping",
+      "category_b": "billing",
+      "text_a": "URGENT: My credit card was billed $103.00 but my subscription plan should be cheaper. Why is the invoice wrong?",
+      "text_b": "My credit card was billed $315.49 but my subscription plan should be cheaper. Why is the invoice wrong?"
+    },
+    {
+      "score": 0.9304432865502719,
+      "category_a": "shipping",
+      "category_b": "billing",
+      "text_a": "URGENT: My credit card was billed $103.00 but my subscription plan should be cheaper. Why is the invoice wrong?",
+      "text_b": "my credit card was billed $31.49 but my subscription plan should be cheaper. why is the invoice wrong?"
+    }
+  ]
+}

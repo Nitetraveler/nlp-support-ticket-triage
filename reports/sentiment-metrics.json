@@ -1,0 +1,49 @@
+{
+  "model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+  "device": "cpu",
+  "n_tickets": 300,
+  "duration_seconds": 10.86310586500008,
+  "tickets_per_second": 27.61641134020172,
+  "negative_share_by_category": {
+    "account": 0.8928571428571429,
+    "billing": 0.8152173913043478,
+    "shipping": 0.8378378378378378,
+    "technical": 0.8490566037735849
+  },
+  "sentiment_counts": {
+    "NEGATIVE": 252,
+    "POSITIVE": 48
+  },
+  "samples": [
+    {
+      "text": "Thank you, the replacement FitBand 5 works perfectly.",
+      "label": "POSITIVE",
+      "score": 0.9998557567596436
+    },
+    {
+      "text": "This is very frustrating! My order ORD-583920 still has not arrived.",
+      "label": "NEGATIVE",
+      "score": 0.9997491240501404
+    },
+    {
+      "text": "The package for order ORD-120934 was delivered to the wrong address.",
+      "label": "NEGATIVE",
+      "score": 0.9996875524520874
+    },
+    {
+      "text": "I am not unhappy with how quickly you fixed my invoice.",
+      "label": "POSITIVE",
+      "score": 0.9796144366264343
+    },
+    {
+      "text": "Great, the app crashed again. Just what I needed.",
+      "label": "NEGATIVE",
+      "score": 0.7633047103881836
+    },
+    {
+      "text": "How do I change the email address on my account?",
+      "label": "NEGATIVE",
+      "score": 0.9992120265960693
+    }
+  ]
+}

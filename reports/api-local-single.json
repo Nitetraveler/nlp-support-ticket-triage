@@ -1,0 +1,1 @@
+{"category":"billing","confidence":0.835,"entities":[{"label":"MONEY","text":"49.99","start":24,"end":29},{"label":"ORDER_ID","text":"ORD-482913","start":46,"end":56},{"label":"DATE","text":"March 3","start":60,"end":67}],"sentiment":{"label":"NEGATIVE","score":0.999},"priority":"high"}

@@ -1,0 +1,51 @@
+
+[Challenge Extension - Transformer comparison]
+
+TF-IDF + Logistic Regression:
+Accuracy: 0.9789
+Macro-F1: 0.9754
+Saved classifier: 30.60 KiB
+Mean API latency: 81.32 ms
+P95 API latency: 83.87 ms
+
+BERT-mini:
+Accuracy: 0.9789
+Macro-F1: 0.9754
+Training time: 96.30 seconds
+Saved model: 43.53 MiB
+Mean API latency: 93.87 ms
+P95 API latency: 112.33 ms
+
+Docker image comparison:
+Version 1.0: 2.929 GB
+Version 1.1: 3.103 GB
+Image size increase: 174.72 MB
+
+Both classifiers achieved identical held-out macro-F1
+and confusion matrices. The synthetic corpus contains
+repeated templates and apparent injected label noise.
+
+BERT required 96 seconds of CPU fine-tuning.
+The original TF-IDF training wall-clock time was not
+explicitly recorded, so no fabricated timing is reported.
+
+Recommendation:
+Retain TF-IDF as the default production classifier.
+It achieves equivalent measured classification performance
+with a substantially smaller classifier artifact and
+simpler training requirements. Keep BERT as an optional
+engine for future evaluation on diverse real-world tickets.
+
+The API latency benchmark includes shared sentiment and
+NER processing, not just classification. It uses ten
+measured requests per engine after three warm-up requests.
+
+[Challenge - Additional measured training comparison]
+
+TF-IDF final pipeline refit: 0.0726 seconds.
+BERT-mini fine-tuning: 96.30 seconds.
+TF-IDF refit macro-F1: 0.9754.
+
+The TF-IDF measurement excludes model selection,
+cross-validation and grid search. The original
+production model was not overwritten.

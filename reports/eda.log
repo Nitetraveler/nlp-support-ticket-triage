@@ -1,0 +1,40 @@
+Shape: (2000, 3)
+
+Class distribution:
+category
+technical    693
+billing      605
+shipping     444
+account      258
+
+Mean length per class:
+           n_chars  n_tokens
+category                    
+account       97.9       9.1
+billing      109.3      10.7
+shipping      99.6      10.4
+technical    100.0      11.2
+
+Exact duplicate texts: 105
+Distinct texts with conflicting labels: 6
+
+Top 8 unigrams per class:
+  account    account, email, emailtoken, please, thank, not, address, log
+  billing    moneytoken, invoice, orderidtoken, order, bill, subscription, please, thank
+  shipping   orderidtoken, order, deliver, not, arrive, thank, parcel, courier
+  technical  errorcodetoken, show, error, update, not, app, time, thank
+
+Top 10 bigrams overall:
+  order orderidtoken: 534
+  show error: 380
+  good morning: 336
+  hi team: 311
+  thank great: 254
+  service ever: 249
+  soon possible: 246
+  worst service: 244
+  help soon: 243
+  thank advance: 242
+
+Vocabulary size: 313 | hapax legomena: 122
+Sample hapax: ['tiwce', 'crahses', 'eamil', 'aguust', 'wort', 'thakns', 'faield', 'invocie', 'ogod', 'authenticatoin']

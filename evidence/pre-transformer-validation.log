@@ -1,0 +1,135 @@
+========== 1. CLASSIFIER FINAL METRICS ==========
+{
+  "accuracy": 0.9789,
+  "macro_f1": 0.9754,
+  "best_params": {
+    "clf__C": "0.5",
+    "clf__class_weight": "None",
+    "tfidf__ngram_range": "(1, 1)"
+  },
+  "n_train": 1516,
+  "n_test": 379
+}
+
+========== 2. CROSS-VALIDATION RESULTS ==========
+{
+  "MultinomialNB": {
+    "mean": 0.9696110425892158,
+    "std": 0.009489361916773695,
+    "folds": [
+      0.9823318025607021,
+      0.9698189053166818,
+      0.972695090753167,
+      0.9702841322427718,
+      0.9529252820727562
+    ]
+  },
+  "LogisticRegression": {
+    "mean": 0.9696110425892158,
+    "std": 0.009489361916773695,
+    "folds": [
+      0.9823318025607021,
+      0.9698189053166818,
+      0.972695090753167,
+      0.9702841322427718,
+      0.9529252820727562
+    ]
+  },
+  "LinearSVC": {
+    "mean": 0.9696110425892158,
+    "std": 0.009489361916773695,
+    "folds": [
+      0.9823318025607021,
+      0.9698189053166818,
+      0.972695090753167,
+      0.9702841322427718,
+      0.9529252820727562
+    ]
+  }
+}
+0.9696110425892158
+
+========== 3. CLASS WEIGHT EXPERIMENT ==========
+{
+  "None": {
+    "account_recall": 0.9555555555555556,
+    "macro_f1": 0.9754298989075649
+  },
+  "balanced": {
+    "account_recall": 0.9555555555555556,
+    "macro_f1": 0.9754298989075649
+  }
+}
+
+========== 4. CONFUSION MATRIX ==========
+           account  billing  shipping  technical
+account         43        0         1          1
+billing          2      118         0          1
+shipping         0        1        85          0
+technical        0        1         1        125
+
+Raw leaked test rows: 27
+Misclassified tickets: 8
+
+========== 5. MISCLASSIFICATION ANALYSIS ==========
+
+Example 1
+True: technical
+Pred: billing
+Text: The apyment for order ORD-254532 failed but $266.49 was still taken from my bank account. Thank you, you are great.
+
+Example 2
+True: account
+Pred: technical
+Text: Hi team, I cannot connect my PowerDock to the wifi network, it times out after a few seconds. Regards.
+
+Example 3
+True: billing
+Pred: technical
+Text: Sync between the mobile app and my PowerDock stopped working on November 22. Please help as soon as possible.
+
+Example 4
+True: shipping
+Pred: billing
+Text: URGENT: My credit card was billed $103.00 but my subscription plan should be cheaper. Why is the invoice wrong?
+
+Example 5
+True: billing
+Pred: account
+Text: Please delete my account and all personal data linked to farid84@example.com.
+
+Example 6
+True: account
+Pred: shipping
+Text: Hi team, The courier says my PowerDock was delivered but I never received the parcel. I am really angry about this.
+
+Example 7
+True: technical
+Pred: shipping
+Text: Hello, The courier says my HomeCam Pro was delivered but I never received the parcel. Worst serivce ever.
+
+Example 8
+True: billing
+Pred: account
+Text: good morning, i cannot log in because my account is locked after too many attempts. thanks in advance!
+
+========== 6. VERIFY CLASSIFIER THRESHOLD ==========
+Accuracy: 0.9789
+Macro-F1: 0.9754
+Classes: ['account', 'billing', 'shipping', 'technical']
+PASS: Required classifier performance
+PASS: Task 4
+
+========== 7. VERIFY TRANSFORMER READINESS ==========
+PyTorch: 2.2.2+cpu
+Transformers: 4.40.2
+Sentence Transformers: 2.7.0
+Hugging Face Hub: 0.23.4
+Configured CPU threads: 2
+PASS: Transformer libraries ready
+
+========== 8. HUGGING FACE CONNECTIVITY ==========
+DistilBERT HTTP: 200
+MiniLM HTTP: 200
+
+========== FINAL PRE-TRANSFORMER CHECKS COMPLETE ==========

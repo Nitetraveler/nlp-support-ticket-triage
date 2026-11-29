@@ -1,0 +1,28 @@
+Loading: distilbert/distilbert-base-uncased-finetuned-sst-2-english
+
+========== SENTIMENT EXAMPLES ==========
+POSITIVE 1.000  Thank you, the replacement FitBand 5 works perfectly.
+NEGATIVE 1.000  This is very frustrating! My order ORD-583920 still has not arrived.
+NEGATIVE 1.000  The package for order ORD-120934 was delivered to the wrong address.
+POSITIVE 0.980  I am not unhappy with how quickly you fixed my invoice.
+NEGATIVE 0.763  Great, the app crashed again. Just what I needed.
+NEGATIVE 0.999  How do I change the email address on my account?
+
+========== SCORE 300 TICKETS ==========
+Scored 300 tickets in 10.9s (27.6 tickets/s on CPU)
+
+Share NEGATIVE per category:
+category
+account      0.893
+billing      0.815
+shipping     0.838
+technical    0.849
+
+Sentiment counts:
+sentiment
+NEGATIVE    252
+POSITIVE     48
+
+Saved model + tokenizer to models/sentiment
+PASS: Sentiment sample predictions
+PASS: 300-ticket sentiment evaluation

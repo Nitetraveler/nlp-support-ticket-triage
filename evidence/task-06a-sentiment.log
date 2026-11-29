@@ -1,0 +1,54 @@
+========== FINALIZE TASK 4 WRITTEN ANALYSIS ==========
+========== TASK 6A: DISTILBERT SENTIMENT ==========
+Loading: distilbert/distilbert-base-uncased-finetuned-sst-2-english
+/home/ubuntu/nlp-lab/.venv/lib/python3.12/site-packages/huggingface_hub/file_download.py:1132: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+
+========== SENTIMENT EXAMPLES ==========
+POSITIVE 1.000  Thank you, the replacement FitBand 5 works perfectly.
+NEGATIVE 1.000  This is very frustrating! My order ORD-583920 still has not arrived.
+NEGATIVE 1.000  The package for order ORD-120934 was delivered to the wrong address.
+POSITIVE 0.980  I am not unhappy with how quickly you fixed my invoice.
+NEGATIVE 0.763  Great, the app crashed again. Just what I needed.
+NEGATIVE 0.999  How do I change the email address on my account?
+
+========== SCORE 300 TICKETS ==========
+Scored 300 tickets in 10.9s (27.6 tickets/s on CPU)
+
+Share NEGATIVE per category:
+category
+account      0.893
+billing      0.815
+shipping     0.838
+technical    0.849
+
+Sentiment counts:
+sentiment
+NEGATIVE    252
+POSITIVE     48
+
+Saved model + tokenizer to models/sentiment
+PASS: Sentiment sample predictions
+PASS: 300-ticket sentiment evaluation
+
+========== OFFLINE SENTIMENT VALIDATION ==========
+{'label': 'NEGATIVE', 'score': 0.9992627501487732}
+PASS: Offline sentiment inference
+
+========== VERIFY SAVED MODEL FILES ==========
+PASS: models/sentiment/config.json
+PASS: models/sentiment/model.safetensors
+PASS: models/sentiment/tokenizer.json
+PASS: models/sentiment/tokenizer_config.json
+PASS: models/sentiment/vocab.txt
+PASS: reports/sentiment-metrics.json
+PASS: reports/sentiment-scored.csv
+total 257M
+-rw-rw-r-- 1 ubuntu ubuntu  774 Nov 29 08:53 config.json
+-rw------- 1 ubuntu ubuntu 256M Nov 29 08:53 model.safetensors
+-rw-rw-r-- 1 ubuntu ubuntu  125 Nov 29 08:53 special_tokens_map.json
+-rw-rw-r-- 1 ubuntu ubuntu 695K Nov 29 08:53 tokenizer.json
+-rw-rw-r-- 1 ubuntu ubuntu 1.3K Nov 29 08:53 tokenizer_config.json
+-rw-rw-r-- 1 ubuntu ubuntu 227K Nov 29 08:53 vocab.txt
+
+========== TASK 6A ALL CHECKS PASSED ==========

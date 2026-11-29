@@ -1,0 +1,301 @@
+ticket_id,text,category,sentiment,sentiment_score
+T01364,"Hello, After the update on July 12 my AeroBuds keeps showing error code E-990. This is very frustrating!",technical,NEGATIVE,0.9990691542625427
+T00621,"Hi team, I cannot connect my AeroBuds to the wifi network, it times out after a few seconds. Please help as soon as possible.",technical,NEGATIVE,0.9983617663383484
+T00989,After the update on January 24 my AeroBuds keeps showing error code E-300. This is very frustrating!,technical,NEGATIVE,0.9994077682495117
+T01361,"good morning, my credit card was billed $263.99 but my subscription plan should be cheaper. why is the invoice wrong? this is very frustrating!",billing,NEGATIVE,0.9996274709701538
+T00593,URGENT: The FitBand 5 firmware update failed and now the device will not turn on. Please help as soon as possible.,technical,NEGATIVE,0.9900469183921814
+T01089,"Hello, I cannot connect my AeroBuds to the wifi network, it times out after a few seconds. I am really angry about this.",technical,NEGATIVE,0.999584972858429
+T00836,After the update on November 27 my HomeCam Pro keeps showing error code E-287. Worst service ever.,technical,NEGATIVE,0.9998067021369934
+T01873,The billnig page shows an error when I try to download my invoice for July 22. Regards.,billing,NEGATIVE,0.9996190071105957
+T00624,"Order ORD-670816 arrived damaged and the SmartHub X2 box was crushed. Thank you, you are great.",shipping,NEGATIVE,0.9954895377159119
+T00882,"i cannot connect my powerdock to the wifi network, it times out after a few seconds. please help as soon as possible.",technical,NEGATIVE,0.9987155199050903
+T01672,Can you explain the extra fee of $299.49 on my statement from July 23? I am really angry about this.,billing,NEGATIVE,0.9994482398033142
+T01385,"Good morning, I was charged $161.00 twice for order ORD-884645 on December 24. Please fix the invoice. Thank you, you are great.",billing,POSITIVE,0.9997226595878601
+T00110,The package for order ORD-389599 was delivered to the wrong address. Worst service ever.,shipping,NEGATIVE,0.9997863173484802
+T00324,"Hello, Please delete my account and all personal data linked to anna15@example.com.",account,NEGATIVE,0.9992781281471252
+T00309,"Hi team, Can you explain the extra fee of $71.99 on my statement from October 18? Worst service ever.",billing,NEGATIVE,0.9997372031211853
+T00797,When will order ORD-828909 ship? I paid $291.49 for express delivery. This is very frustrating!,shipping,NEGATIVE,0.9994210004806519
+T00487,"Hello, I need a refund of $278.00 because I cancelled my subscription on October 19. Thank you, you are great.",billing,POSITIVE,0.9991683959960938
+T00991,"good morning, after the update on september 9 my homecam pro keeps showing error code e-531. please help as soon as possible.",technical,NEGATIVE,0.8100871443748474
+T00071,"Good morning, My HomeCam Pro shows error E-367 and the battery drains in one hour. Thank you, you are great.",technical,POSITIVE,0.9991627931594849
+T01662,Sync between the mobile app and my SmartHub X2 stopped working on May 25. Regards.,technical,NEGATIVE,0.9995864033699036
+T01534,The package for ordre ORD-635747 was delivered to the wrong address. Worst service ever.,shipping,NEGATIVE,0.9997922778129578
+T00909,"hello, the aerobuds app crashes every time i open the settings screen. thank you, you are great.",technical,POSITIVE,0.9995740056037903
+T00352,"Hello, I cannot connect my SmartHub X2 to the wifi network, it times out aftre a few seconds. Regards.",technical,NEGATIVE,0.997569739818573
+T01478,After the update on June 12 my AeroBuds keeps showing error code E-898. I am really angry about this.,technical,NEGATIVE,0.9995123147964478
+T01671,"Good morning, When will order ORD-557065 ship? I paid $210.00 for express delivery. This is very frustrating!",shipping,NEGATIVE,0.9993367791175842
+T00565,"Hi team, My credit card was billed $120.00 but my subscription plan should be cheaper. Why is the invoice wrong? Thank you, you are great.",billing,NEGATIVE,0.963231086730957
+T00608,"Good morning, After the update on February 8 my AeroBuds keeps showing error code E-206. Please help as soon as possible.",technical,POSITIVE,0.6189495921134949
+T01514,The PowerDock firmware update failed and now the device will not turn on. Please help as soon as possible.,technical,NEGATIVE,0.9294602274894714
+T00346,"Good morning, When will order ORD-279022 ship? I paid $302.00 for express delivery. Worst service ever.",shipping,NEGATIVE,0.9998098015785217
+T01170,"Good morning, Sync between the mobile app and my SmartHub X2 stopped working on June 21. Worst service ever.",technical,NEGATIVE,0.9997811913490295
+T00776,"Good morning, My credit card was billed $68.49 but my subscription plan should be cheaper. Why is the invoice wrong? This is very frustrating!",billing,NEGATIVE,0.9996349811553955
+T01406,"good morning, i cannot connect my smarthub x2 to the wifi network, it times out after a few seconds.",technical,NEGATIVE,0.9989222288131714
+T00519,URGENT: The billing page shows an error when I try to download my invoice for October 25. Regards.,billing,NEGATIVE,0.9995012283325195
+T01277,I was charged $389.00 twice for order ORD-805477 on May 8. Please fix the invoice. Please help as soon as possible.,billing,NEGATIVE,0.9966083765029907
+T00804,The package for order ORD-885575 was delivered to the wrong address. Worst service ever.,shipping,NEGATIVE,0.9997887015342712
+T00946,Sync between the mobile app and my FitBand 5 stopped working on May 8. Regards.,technical,NEGATIVE,0.9995070695877075
+T01960,sync between the mobile app and my powerdock stopped working on august 17. i am really angry about this.,technical,NEGATIVE,0.9996918439865112
+T00454,"Hi team, My order ORD-157398 has not arrived yet and the tracking has not changed since June 2. Thanks in advance!",shipping,POSITIVE,0.8825967311859131
+T00363,"URGENT: I cannot connect my FitBand 5 to the wifi network, it times out after a few seconds. Regards.",technical,NEGATIVE,0.9983246922492981
+T00204,"Hi team, My AeroBuds shows error E-141 and the battery drains in one hour. Thanks in advance!",technical,NEGATIVE,0.9422285556793213
+T01633,urgent: my credit card was billed $103.00 but my subscription plan should be cheaper. why is the invoice wrong? regards.,billing,NEGATIVE,0.9993929862976074
+T01224,urgent: can you explain the extra fee of $88.99 on my statement from july 4? please help as soon as possible.,billing,NEGATIVE,0.9788724780082703
+T01003,The billing page shows an error when I try to download my invoice for January 17. This is very frustrating!,billing,NEGATIVE,0.9997692704200745
+T01881,My FitBand 5 shows error E-641 and the battery drains in one hour. I am really angry about this.,technical,NEGATIVE,0.9995701909065247
+T01374,"Hi team, Sync between the mobile app and my AeroBuds stopped working on April 11. Worst service ever.",technical,NEGATIVE,0.9997954964637756
+T01999,Can you explain the extra fee of $350.99 on my statement from June 21? Regards.,billing,NEGATIVE,0.9824901223182678
+T01325,URGENT: Sync between the mobile app and my SmartHub X2 stopped working on September 1. I am really angry about this.,technical,NEGATIVE,0.9996050000190735
+T00385,My credit card was billed $79.99 but my subscription plan should be cheaper. Why is the invoice wrong? I am really angry about this.,billing,NEGATIVE,0.9997023940086365
+T00197,"Hello, I need a refund of $346.00 because I cancelled my subscription on October 24.",billing,NEGATIVE,0.9996039271354675
+T01086,Please delete my account and all personal data linked to divya8@example.com. Please help as soon as possible.,account,NEGATIVE,0.9985792636871338
+T01152,"Good morning, After the update on May 7 my SmartHub X2 keeps showing error coed E-809. Please help as soon as possible.",technical,NEGATIVE,0.9891616106033325
+T01694,"Good morning, My credit card was billed $261.49 but my subscription plan should be cheaper. Why is the invoice wrong? This is very frustrating!",billing,NEGATIVE,0.9996188879013062
+T00484,After the update on January 19 my PowerDock keeps showing error code E-293. Thanks in advance!,technical,POSITIVE,0.9703763723373413
+T00532,The billing page shows an erorr when I try to download my invoice for July 3. Thanks in advance!,billing,POSITIVE,0.9387542009353638
+T00523,"Hi team, How do I change the email address on my account from farid52@example.com? Please help as soon as possible.",account,NEGATIVE,0.9870274662971497
+T01685,"Hi team, I was charged $245.99 twice for order ORD-657742 on November 27. Please fix the invoice. Thanks in advance!",billing,POSITIVE,0.9578982591629028
+T00367,"Hello, The PowerDock app crashes every time I open the settings screen. This is very frustrating!",technical,NEGATIVE,0.9995347261428833
+T01355,"I cannot connect my AeroBuds to the wifi network, it times out after a few seconds. I am really angry about this.",technical,NEGATIVE,0.9995761513710022
+T00759,URGENT: The courier says my SmartHub X2 was delivered but I never received the parcel. I am really angry about this.,shipping,NEGATIVE,0.9985454082489014
+T01748,The package for order ORD-637898 was delivered to the wrong address. Please help as soon as possible.,shipping,NEGATIVE,0.9994288086891174
+T00271,my credit card was billed $31.49 but my subscription plan should be cheaper. why is the invoice wrong?,billing,NEGATIVE,0.9996159076690674
+T01012,"Good morning, The billing page shows an error when I try to download my invoice for May 28. Worst service ever.",billing,NEGATIVE,0.999796450138092
+T00990,The PowerDock app crashes every time I open the settings screen. Thanks in advance!,technical,NEGATIVE,0.9627512693405151
+T00842,"Hi team, My HomeCam Pro shows error E-821 and the battery drains in one hour. Thank you, you are great.",technical,POSITIVE,0.9988462924957275
+T00784,The two-factor authentication codes stopped working on my account on March 13. Thanks in advance!,account,POSITIVE,0.9145229458808899
+T00326,URGENT: I need a refund of $234.00 because I cancelled my subscription on August 15.,billing,NEGATIVE,0.9996050000190735
+T00681,"Good morning, My credit card was billed $179.99 but my subscription plan should be cheaper. Why is the invoice wrong? I am really angry about this.",billing,NEGATIVE,0.9996829032897949
+T00490,"Hello, Order ORD-886786 arrived damaged and the PowerDock box was crushed. Please help as soon as possible.",shipping,NEGATIVE,0.9996082186698914
+T00835,"Good morning, The two-factor authentication codes stopped working on my account on March 10. Thank you, you are great.",account,POSITIVE,0.9996206760406494
+T01255,I was charged $331.99 twice for order ORD-497455 on December 6. Please fix the invoice. I am really angry about this.,billing,NEGATIVE,0.9995905756950378
+T00717,"The billing page shows an error when I try to download my invoice for September 8. Thank you, you are great.",billing,POSITIVE,0.9869816899299622
+T00066,The package for order ORD-902777 was delivered to the wrong address. Please help as soon as possible.,shipping,NEGATIVE,0.9994850158691406
+T00723,"Hello, Can you explain the extra fee of $290.00 on my statement from April 9? Worst service ever.",billing,NEGATIVE,0.9997867941856384
+T00859,I need a refund of $68.49 because I cancelled my subscription on March 9. Regards.,billing,NEGATIVE,0.9996258020401001
+T00112,"Hi team, I need a refund of $317.00 because I cancelled my subscription on July 15. Worst service ever.",billing,NEGATIVE,0.9997934699058533
+T00030,The courier says my FitBand 5 was delivered but I never received the parcel. Thanks in advance!,shipping,POSITIVE,0.9868718385696411
+T01549,I was charged $56.00 twice for order ORD-141360 on May 12. Please fix the invoice.,billing,NEGATIVE,0.9978591799736023
+T00252,URGENT: The payment for order ORD-678944 failed but $355.49 was still taken from my bank account. I am really angry about this.,billing,NEGATIVE,0.9995753169059753
+T01758,"Good morning, The courier says my PowerDock was delivered but I never received the parcel. Regards.",shipping,NEGATIVE,0.9931446313858032
+T01842,i need a refund of $338.99 because i cancelled my subscription on march 15. i am really angry about this.,billing,NEGATIVE,0.9997003078460693
+T01287,"good morning, i cannot connect my powerdock to the wifi network, it times out after a few seconds. thanks in advance!",technical,NEGATIVE,0.9837642312049866
+T00602,I cannot log in because my account is locked after too many attempts. I am really angry about this.,account,NEGATIVE,0.999390721321106
+T00718,URGENT: The two-factor authentication codes stopped working on my account on January 15. Please help as soon as possible.,account,NEGATIVE,0.9978119134902954
+T00356,"Good morning, I was charged $211.99 twice for order ORD-886224 on May 23. Please fix the invoice.",billing,NEGATIVE,0.9933847784996033
+T00937,the courier syas my powerdock was delivered but i never received the parcel. regards.,shipping,NEGATIVE,0.9979178309440613
+T00417,My order ORD-993163 has not arrived yet and the tracking has not changed since September 27.,shipping,NEGATIVE,0.9962273836135864
+T01275,"Good morning, Can you explain the extra fee of $235.99 on my statement from June 1? Please help as soon as possible.",billing,POSITIVE,0.8147361278533936
+T01879,The billing page shows an error when I try to download my invoice for March 5.,billing,NEGATIVE,0.9997372031211853
+T01369,"Hello, My FitBand 5 shows error E-153 and the battery drains in one hour. Regards.",technical,NEGATIVE,0.9984392523765564
+T01642,"Hi team, Order ORD-203782 arrived damaged and the PowerDock box was crushed. Thanks in advance!",shipping,NEGATIVE,0.9986575841903687
+T01675,"Hello, Order ORD-654893 arrived damaged and the AeroBuds box was crushed. Please help as soon as possible.",shipping,NEGATIVE,0.9995768666267395
+T00714,"Good morning, The package for order ORD-717518 was delivered to the wrong address.",shipping,NEGATIVE,0.999285876750946
+T00628,"Hello, The courier says my HomeCam Pro was delivered but I never received the parcel. Worst serivce ever.",technical,NEGATIVE,0.9997758269309998
+T00344,"hello, my credit card was billed $263.49 but my subscription plan should be cheaper. why is the invoice wrong? this is very frustrating!",billing,NEGATIVE,0.9996877908706665
+T00469,"hi team, the package for order ord-450504 was delivered to the wrong address. i am really angry about this.",shipping,NEGATIVE,0.9997416138648987
+T01840,"hi team, after the update on november 28 my fitband 5 keeps showing error code e-856.",technical,NEGATIVE,0.9958686828613281
+T00562,"Hi team, The courier says my SmartHub X2 was delivered but I never receievd the parcel. Worst service ever.",shipping,NEGATIVE,0.9997679591178894
+T01509,"Hello, After the update on September 21 my HomeCam Pro keeps showing error code E-418. This is very frustrating!",technical,NEGATIVE,0.9993320107460022
+T01135,"good morning, my order ord-271081 has not arrived yet and the tracking has not changed since jaunary 23.",technical,NEGATIVE,0.996220052242279
+T01942,Please delete my account and all personal data linked to brian23@example.com. This is very frustrating!,account,NEGATIVE,0.9997052550315857
+T00291,The courier says my FitBand 5 was delivered but I never receivde the parcel.,shipping,NEGATIVE,0.996746301651001
+T00661,"Hi team, The SmartHub X2 app crashes every time I open the settings screen. Thanks in advance!",technical,NEGATIVE,0.8219752311706543
+T01301,The package for order ORD-984826 was delivered to the wrong address. Regards.,shipping,NEGATIVE,0.9996023774147034
+T01192,"Hello, I cannot connect my HomeCam Pro to the wifi network, it times out after a few seconds. Please help as soon as possible.",technical,NEGATIVE,0.9981666803359985
+T00255,"my order ord-722314 has not arrived yet and the tracking has not changed since august 3. thank you, you are great.",shipping,POSITIVE,0.9997426867485046
+T01924,URGENT: Sync between the mobile app and my HomeCam Pro stopped working on December 27. This is very frustrating!,technical,NEGATIVE,0.999527096748352
+T01857,"Hi team, The FitBand 5 firmware update failed and now the device will not turn on. I am really angry about this.",technical,NEGATIVE,0.9876915812492371
+T00865,Can you explain the extra fee of $360.99 on my statement from October 19?,billing,NEGATIVE,0.9915227890014648
+T01476,after the upadte on december 6 my fitband 5 keeps showing error code e-394.,technical,NEGATIVE,0.9963991641998291
+T00605,How do I change the email address on my account from farid4@example.com? I am really angry about this.,account,NEGATIVE,0.9996968507766724
+T00769,my homecam pro shows reror e-748 and the battery drains in one hour. this is very frustrating!,technical,NEGATIVE,0.9994500279426575
+T01145,"Hi team, I nede a refund of $221.49 because I cancelled my subscription on April 9. This is very frustrating!",billing,NEGATIVE,0.9995434880256653
+T01211,URGENT: When will order ORD-112088 ship? I paid $371.49 for express delivery. This is very frustrating!,shipping,NEGATIVE,0.9995418787002563
+T01769,URGENT: My FitBand 5 shows error E-828 and the battery drains in one hour. Thanks in advance!,technical,NEGATIVE,0.9865177273750305
+T00999,Please delete my account and all personal data linked to anna10@example.com. Regards.,account,NEGATIVE,0.9995318651199341
+T00234,"Hi team, My order ORD-286291 has not arrived yet and the tracking has not changed since October 17. I am really angry about this.",shipping,NEGATIVE,0.9991563558578491
+T01106,URGENT: I need a refund of $112.99 because I cancelled my subscription on October 2. This is very frustrating!,billing,NEGATIVE,0.9995763897895813
+T00189,the powerdock firmware update failed and now the device will not turn on. i am really angry about this.,technical,NEGATIVE,0.9923128485679626
+T01480,When will order ORD-338944 ship? I paid $179.49 for express delivery. Thanks in advance!,shipping,POSITIVE,0.9633774161338806
+T01467,"Hello, Sync between the mobile app and my HomeCam Pro stopped working on April 26.",technical,NEGATIVE,0.9994753003120422
+T01144,"Hi team, My order ORD-421276 has not arrived yet and the tracking has not changed since April 14. This is very frustrating!",shipping,NEGATIVE,0.9989898800849915
+T00815,URGENT: The package for order ORD-418476 was delivered to the wrong address. I am really nagry about this.,shipping,NEGATIVE,0.9994694590568542
+T00136,"Hi team, Please delete my account and all personal data linked to chen82@example.com. This is very frustrating!",account,NEGATIVE,0.9996577501296997
+T00121,URGENT: The payment for order ORD-346205 failed but $64.00 was still taken from my bank account. Worst service ever.,billing,NEGATIVE,0.9998050332069397
+T01055,My order ORD-925646 has not arrived yet and the tracking has not changed since March 4. I am really angry about this.,shipping,NEGATIVE,0.9989199638366699
+T00299,URGENT: I need a refund of $29.49 because I cancelled my subscription on December 6. Thanks in advance!,billing,NEGATIVE,0.9721983075141907
+T00305,URGENT: After the update on December 2 my HomeCam Pro keeps showing error code E-138.,technical,NEGATIVE,0.9982628226280212
+T00760,"Hi team, The AeroBuds app crashes every time I open the settings screen. Regards.",technical,NEGATIVE,0.9989181756973267
+T00232,"Good morning, The PowerDock firmware update failed and now the device will not turn on. Thanks in advance!",technical,NEGATIVE,0.820219099521637
+T00720,"Good morning, My credit card was billed $257.99 but my subscription plan should be cheaper. Why is the nivoice wrong? Regards.",billing,NEGATIVE,0.9994202852249146
+T01300,URGENT: The billing page shows an error when I try to download my invoice for March 24. Regards.,billing,NEGATIVE,0.9995735287666321
+T00993,"The payment for order ORD-475691 failed but $66.99 was still taken from my bank account. Thank you, you are great.",billing,POSITIVE,0.9906533360481262
+T00580,can you explain the extra fee of $374.00 on my statement from december 5? thanks in advance!,billing,POSITIVE,0.9935451745986938
+T00308,"Hello, The courier says my SmartHub X2 was delivered but I never received the parcel. Please help as soon as possible.",shipping,NEGATIVE,0.9764883518218994
+T01990,urgent: the package for order ord-193774 was delivered to the wrong address. please help as soon as possible.,shipping,NEGATIVE,0.998745322227478
+T00414,When will order ORD-927154 ship? I paid $291.00 for express delivery. Regards.,shipping,NEGATIVE,0.9969929456710815
+T00354,I was charged $187.00 twice for order ORD-461551 on April 24. Please fix the invoice. I am really angry about this.,billing,NEGATIVE,0.9996547698974609
+T01208,URGENT: The payment for order ORD-670977 failed but $295.49 was still taken from my bank account. Please help as soon as possible.,billing,NEGATIVE,0.9983665347099304
+T01239,"Good morning, I need a refund of $303.49 because I cancelled my subscription on May 8.",billing,NEGATIVE,0.9995344877243042
+T01953,"Good morning, I cannot connect my HomeCam Pro to the wifi network, it times out after a few seconds. Thanks in advance!",technical,NEGATIVE,0.9860911965370178
+T00475,URGENT: The package for order ORD-769650 was delivered to the wrong address. This is very frustrating!,shipping,NEGATIVE,0.9996131062507629
+T00432,I forgot my password and the reset email never arrives. Please help as soon as possible.,account,NEGATIVE,0.999243974685669
+T01018,"Hello, The billing page shows an error when I try to download my invoice for June 6. Worst service ever.",billing,NEGATIVE,0.9997952580451965
+T00591,When will order ORD-923622 ship? I paid $152.99 for express delivery. Thanks in advance!,shipping,POSITIVE,0.9802396893501282
+T01303,URGENT: My AeroBuds shows error E-682 and the battery drains in one hour. I am really angry about this.,technical,NEGATIVE,0.9994484782218933
+T01938,the two-factor authentication codes stopped working on my account on may 12. worst service ever.,account,NEGATIVE,0.9997854828834534
+T00238,"Hi team, My credit card was billed $119.00 but my subscription plan should be cheaper. Why is the invoice wrong? I am really angry about this.",billing,NEGATIVE,0.9996875524520874
+T01256,URGENT: Can you explain the extra fee of $276.99 on my statement from February 18? This is very frustrating!,billing,NEGATIVE,0.9988412261009216
+T00948,Order ORD-971865 arrived damaged and the SmartHub X2 box was crushed. This is very frustrating!,shipping,NEGATIVE,0.9997714161872864
+T00911,"Hi team, My AeroBuds shows error E-569 and the battery drains in one hour. Thanks in advance!",technical,NEGATIVE,0.8703536987304688
+T01934,I was charged $219.49 twice for roder ORD-424553 on December 25. Please fix the invoice. Regards.,billing,NEGATIVE,0.9945317506790161
+T00213,The payment for order ORD-579404 failed but $356.00 was still taken from my bank account.,billing,NEGATIVE,0.9993442893028259
+T00024,URGENT: The PowerDock app crahses every time I open the settings screen.,technical,NEGATIVE,0.9835039377212524
+T01150,"Hello, The payment for order ORD-800674 failed but $100.99 was still taken from my bank account.",billing,NEGATIVE,0.9990594983100891
+T00064,"Hello, I cannot connect my SmartHub X2 to the wifi network, it times out after a few seconds. Please help as soon as possible.",technical,NEGATIVE,0.9984436631202698
+T00781,The FitBand 5 firmware update failed and now the device will not turn on. Worst service ever.,technical,NEGATIVE,0.9978824257850647
+T00300,"URGENT: My AeroBuds shows error E-713 and the battery drains in one hour. Thank you, you are great.",technical,POSITIVE,0.9984161853790283
+T01164,My PowerDock shows error E-304 and the battery drains in one hour. This is very frustrating!,technical,NEGATIVE,0.9994307160377502
+T01473,"good morning, the aerobuds app crashes every time i open the settings screen. thank you, you are great.",technical,POSITIVE,0.9982535243034363
+T01667,URGENT: The two-factor authentication codes stopped working on my account on July 11. This is very frustrating!,account,NEGATIVE,0.9994764924049377
+T01332,My HomeCam Pro shows error E-185 and the battery drains in one hour. I am really angry about this.,billing,NEGATIVE,0.9994853734970093
+T00932,"Hello, My PowerDock shows error E-334 and the battery drains in one hour. Regards.",technical,NEGATIVE,0.9976398944854736
+T00498,I cannot log in because my account is locked after too many attempts. Regards.,account,NEGATIVE,0.9989991784095764
+T01142,I was charged $251.99 twice for order ORD-602073 on August 7. Please fix the invoice.,billing,NEGATIVE,0.998023271560669
+T00333,"The billing page shows an error when I try to download my invoice for January 13. Thank you, you are great.",billing,POSITIVE,0.9819850325584412
+T01932,"Hello, The payment for order ORD-816412 failed but $102.99 was still taken from my bank account. I am really angry about this.",billing,NEGATIVE,0.9996483325958252
+T01235,"The apyment for order ORD-254532 failed but $266.49 was still taken from my bank account. Thank you, you are great.",technical,POSITIVE,0.8351818919181824
+T00998,"Hi team, I need a refund of $57.00 because I cancelled my subscription on June 18. Regards.",billing,NEGATIVE,0.9994903802871704
+T00590,"Hi team, My AeroBuds shows error E-974 and the btatery drains in one hour. Regards.",technical,NEGATIVE,0.9964545965194702
+T00555,"Hello, My credit card was billed $237.49 but my usbscription plan should be cheaper. Why is the invoice wrong? Thanks in advance!",billing,NEGATIVE,0.9965304732322693
+T01993,"Hi team, I need a refund of $279.49 because I cancelled my subscription on June 8. This is very frustrating!",billing,NEGATIVE,0.9996470212936401
+T00680,URGENT: My credit card was billed $96.00 but my subscription plan should be cheaper. Why is the invoice wrong? Worst service ever.,billing,NEGATIVE,0.9998156428337097
+T01105,"Hi team, The SmartHub X2 app crashes every time I open the settings screen. Please help as soon as possible.",technical,NEGATIVE,0.9979355335235596
+T01220,"Hello, Sync between the mobile app and my AeroBuds stopped working on June 18. Please help as soon as possible.",technical,NEGATIVE,0.9975494742393494
+T00116,"Hi team, When will order ORD-107459 ship? I paid $35.99 for express delivery. This is very frustrating!",shipping,NEGATIVE,0.9995129108428955
+T01609,"Hello, I cannot connect my HomeCam Pro to the wifi network, it times out after a few seconds. This is very frustrating!",technical,NEGATIVE,0.999484658241272
+T00774,URGENT: Order ORD-817597 arrived damaged and the PowerDock box was crushed. Please help as soon as possible.,shipping,NEGATIVE,0.9996142387390137
+T01241,"Hello, I was charged $312.49 twice for order ORD-792616 on June 22. Please fix the invoice. This is very frustrating!",billing,NEGATIVE,0.9994487166404724
+T00809,The two-factor authentication codes stopped working on my account on May 7. This is very frustrating!,account,NEGATIVE,0.9996805191040039
+T00418,The courier says my PowerDock was delivered but I never received the parcel. Please help as soon as possible.,shipping,NEGATIVE,0.9667770266532898
+T00248,The SmartHub X2 firmware update failed and now the device will not turn on. Please help as soon as possible.,technical,NEGATIVE,0.9890357851982117
+T01764,"hello, the package for order ord-207174 was delivered to the wrong address. this is very frustrating!",shipping,NEGATIVE,0.9996752738952637
+T00442,My order ORD-791048 has not arrived yet and the tracking has not changed since March 28. Worst service ever.,shipping,NEGATIVE,0.9997770190238953
+T00416,"hello, i cannot connect my smarthub x2 to the wifi network, it times out after a few seconds. thank you, you are great.",technical,POSITIVE,0.9022378921508789
+T00219,My order ORD-663942 has not arrived yet and the tracking has not changed since September 26. Worst service ever.,shipping,NEGATIVE,0.9997773766517639
+T00174,when will order ord-575650 ship? i paid $197.00 for express delivery. thanks in advance!,shipping,POSITIVE,0.9373490214347839
+T01459,URGENT: I was charged $376.00 twice for order ORD-324411 on September 28. Please fix the invoice. Thanks in advance!,billing,POSITIVE,0.8733964562416077
+T01285,The SmartHub X2 app crashes every time I open the settings screen. I am really angry about this.,technical,NEGATIVE,0.999686598777771
+T00771,"Good morning, I need a refund of $390.99 because I cancelled my subscription on February 22. Regards.",billing,NEGATIVE,0.9993041753768921
+T01904,after the update on march 13 my homecam pro keeps showing error code e-629. thanks in advance!,technical,POSITIVE,0.9672806262969971
+T01206,"Hello, I cannot log in because my account is locked after too many attempts. Worst srevice ever.",account,NEGATIVE,0.99969482421875
+T01196,"hello, how do i change the email address on my account from grace52@example.com? worst service ever.",account,NEGATIVE,0.999786913394928
+T01799,"Hi team, My order ORD-981451 has not arrived yet and the rtacking has not changed since September 16. Please help as soon as possible.",shipping,NEGATIVE,0.9868987798690796
+T00033,"URGENT: Order ORD-998668 arrived damaged and the FitBand 5 box was crushed. Thank you, you are great.",shipping,NEGATIVE,0.9978109002113342
+T01811,Order ORD-716560 arrived damaged and the AeroBuds box was crushed. This is very frustrating!,shipping,NEGATIVE,0.9997416138648987
+T00890,the payment for order ord-668787 failed but $263.49 was still taken from my bank account. worst service ever.,billing,NEGATIVE,0.999800980091095
+T00531,"Hello, The courier says my SmartHub X2 was delivered but I never received the parcel. Worst service ever.",shipping,NEGATIVE,0.9997561573982239
+T00125,URGENT: I was charged $51.99 twice for order ORD-749137 on November 10. Please fix the invoice. Please help as soon as possible.,billing,NEGATIVE,0.9965680837631226
+T00691,"I cannot connect my SmartHub X2 to the wifi network, it times out after a few seconds. Please help as soon as possible.",technical,NEGATIVE,0.9986513257026672
+T00164,"hello, sync between the mobile app and my smarthub x2 stopped working on january 20. regards.",technical,NEGATIVE,0.9994258880615234
+T01753,"hi team, the powerdock firmware update failed and now the device will not turn on. please help as soon as possible.",technical,NEGATIVE,0.9802241325378418
+T00654,Please delete my account and all personal data linked to brian76@example.com. Please help as soon as possible.,account,NEGATIVE,0.9986668825149536
+T01986,"Hello, After the update on July 12 my AeroBuds keeps showing error code E-862. Thanks in advance!",technical,POSITIVE,0.9951795339584351
+T01249,"good morning, my order ord-976522 has not arrived yet and the tracking has not changed since august 27. thanks in advance!",shipping,POSITIVE,0.9623327255249023
+T00050,"Hi team, The AeroBuds app crashes every time I open the settings screen. Worst serviec ever.",technical,NEGATIVE,0.9997889399528503
+T01926,"Hi team, The FitBand 5 app crashes every time I open the settings screen. Please help as soon as possible.",technical,NEGATIVE,0.9983929991722107
+T01718,"can you explain the extra fee of $66.99 on my statement from september 5? thank you, you are great.",billing,POSITIVE,0.9998425245285034
+T01460,URGENT: Order ORD-196497 arrived damaged and the FitBand 5 box was crushed. Thanks in advance!,shipping,NEGATIVE,0.9992378950119019
+T01307,My AeroBuds shows error E-260 and the battery drains in one hour. This is very frustrating!,technical,NEGATIVE,0.9993894100189209
+T01098,"Good morning, I cannot log in because my account is locked after too many attempts. Worst service ever.",account,NEGATIVE,0.9996774196624756
+T00931,"hello, the homecam pro app crashes every time i open the settings screen. thanks in advance!",technical,POSITIVE,0.7515573501586914
+T01491,After the update on June 8 my SmartHub X2 keeps showing error code E-516. Thanks in advance!,technical,POSITIVE,0.9863089323043823
+T01750,"Hello, The HomeCam Pro firmware update failed and now the device will not turn on. Regards.",technical,NEGATIVE,0.9956504702568054
+T00240,"good morning, after the update on january 2 my smarthub x2 keeps showing error code e-384. this is very frustrating!",technical,NEGATIVE,0.9985938668251038
+T01665,My HomeCam Pro shows error E-782 and the battery drains in one hour. Please help as soon as possible.,technical,NEGATIVE,0.9979919195175171
+T01490,"good morning, i need a refund of $334.00 because i cancelled my subscription on december 9. this is very frustrating!",billing,NEGATIVE,0.9995601773262024
+T00596,URGENT: The billing page shows an error when I try to download my invoice for October 17.,billing,NEGATIVE,0.9996446371078491
+T01602,Can you explain the extra fee of $268.00 on my statement from March 25? Regards.,billing,NEGATIVE,0.9877853393554688
+T00788,Can you explain the extra fee of $179.49 on my statement from December 9? Worst service ever.,billing,NEGATIVE,0.9997993111610413
+T01963,"Good morning, The billing page shows an error when I try to download my invoice for August 15. Thank you, you are great.",billing,POSITIVE,0.9928394556045532
+T01699,"Hello, The two-factor authentication codes stopped working on my account on May 6. Please help as soon as possible.",account,NEGATIVE,0.9957316517829895
+T00079,I forgot my password and the reset email never arrives. Worst service ever.,account,NEGATIVE,0.9997957348823547
+T00060,"Good morning, My order ORD-981881 has not arrived yet and the tracking has not changed since March 22. Thanks in advance!",shipping,POSITIVE,0.967475414276123
+T00886,URGENT: The package for order ORD-129442 was delivered to the wrong address.,shipping,NEGATIVE,0.999525785446167
+T00725,URGENT: Order ORD-805958 arrived damaged and the PowerDock box was crushed.,shipping,NEGATIVE,0.9997681975364685
+T01524,"Good morning, When will order ORD-815795 ship? I paid $50.49 for express delivery.",shipping,NEGATIVE,0.9979065656661987
+T00074,URGENT: The billing page shows an error when I try to download my invoice for Aguust 21. Regards.,technical,NEGATIVE,0.9996551275253296
+T00353,The package for order ORD-239960 was delivered to the wrong address.,shipping,NEGATIVE,0.999687910079956
+T01386,"Hi team, My order ORD-874031 has not arrived yet and the tracking has not changed since May 5. Please help as soon as possible.",shipping,NEGATIVE,0.9806010723114014
+T00211,The billing page shows an error when I try to download my invoice for January 15. Regards.,billing,NEGATIVE,0.999704897403717
+T00070,"Hello, My PowerDock shows error E-657 and the battery drains in one hour.",technical,NEGATIVE,0.997869610786438
+T00163,URGENT: After the update on September 4 my PowerDock keeps showing error code E-516. Thanks in advance!,technical,POSITIVE,0.986743688583374
+T00685,After the update on February 21 my FitBand 5 keeps showing error code E-507. Worst service ever.,technical,NEGATIVE,0.999805748462677
+T01243,"hello, the billing page shows an error when i try to download my invoice for november 24. this is very frustrating!",billing,NEGATIVE,0.9996930360794067
+T01010,"good morning, i was charged $274.49 twice for order ord-653829 on december 12. please fix the invoice. regards.",billing,NEGATIVE,0.9891433119773865
+T01360,URGENT: The SmartHub X2 app crashes every time I open the settings screen. Thanks in advance!,technical,NEGATIVE,0.9788009524345398
+T01597,"Good morning, When will order ORD-772962 ship? I paid $59.00 for express delivery. Please help as soon as possible.",shipping,NEGATIVE,0.9874946475028992
+T01921,My order ORD-639671 has not arrived yet and the tracking has not changed since March 16. Regards.,shipping,NEGATIVE,0.9876548647880554
+T01773,"good morning, i cannot log in because my account is locked after too many attempts. regards.",account,NEGATIVE,0.9967701435089111
+T00486,The payment for order ORD-995296 failed but $30.00 was still taken from my bank account. Regards.,account,NEGATIVE,0.9987866282463074
+T00988,urgent: the courier says my fitband 5 was delivered but i never received the parcel. this is very frustrating!,shipping,NEGATIVE,0.9986175298690796
+T00537,"hello, the courier says my homecam pro was delivered but i never received the parcel. this is very frustrating!",shipping,NEGATIVE,0.9989126920700073
+T00466,Can you explain the extra fee of $367.49 on my statement from September 16? Thanks in advance!,billing,POSITIVE,0.9936527013778687
+T00046,"Hi team, Whne will order ORD-551839 ship? I paid $200.00 for express delivery. I am really angry about this.",shipping,NEGATIVE,0.9995812773704529
+T00880,The billing page shows an error when I try to download my invoice for March 24. I am really angry about this.,billing,NEGATIVE,0.999776303768158
+T01245,URGENT: After the update on September 9 my PowerDock keeps showing error code E-422. Regards.,technical,NEGATIVE,0.9972449541091919
+T01817,"hi team, the courier says my powerdock was delivered but i never received the parcel. thank you, you are great.",shipping,POSITIVE,0.999700665473938
+T01052,"Hello, The courier says my AeroBuds was delivered but I never received the parcel. Please help as soon as possible.",shipping,NEGATIVE,0.9530858397483826
+T01864,"URGENT: I cannot connect my PowerDock to the wifi network, it times out after a few seconds. Regards.",technical,NEGATIVE,0.9978014826774597
+T00221,"Hi team, My HomeCam Pro shows error E-815 and the battery drains in one hour. Regards.",technical,NEGATIVE,0.9970916509628296
+T00077,"good morning, when will order ord-364369 ship? i paid $51.00 for express delivery. thank you, you are great.",shipping,POSITIVE,0.9997833371162415
+T01908,my homecam pro shows error e-541 and the battery drains in one hour. i am really angry about this.,technical,NEGATIVE,0.9995474219322205
+T01959,URGENT: After the update on July 14 my SmartHub X2 keeps showing error code E-869. Please help as soon as possible.,technical,NEGATIVE,0.9926163554191589
+T00100,the billing page shows an reror when i try to download my invoice for december 2. this is very frustrating!,billing,NEGATIVE,0.9994465708732605
+T00712,"Good morning, Can you explain the extra fee of $399.49 on my statement from April 23? This is very frustrating!",billing,NEGATIVE,0.9982742071151733
+T00430,Can you explain the extra fee of $255.99 on my statement from March 28? This is very frustrating!,billing,NEGATIVE,0.9992545247077942
+T01877,my order ord-516895 has not arrived yet and the tracking has not changed since february 2. this is very frustrating!,shipping,NEGATIVE,0.9986209869384766
+T00376,URGENT: I need a refund of $142.00 because I cancelled my subscription on November 7. Regards.,billing,NEGATIVE,0.9993987083435059
+T01335,URGENT: My credit card was billed $364.99 but my subscription plan should be cheaper. Why is the invoice wrong? I am really angry about this.,billing,NEGATIVE,0.9996774196624756
+T00961,"The package for order ORD-177946 was delivered to the wrong address. Thank you, you are great.",shipping,POSITIVE,0.5941821932792664
+T00031,The AeroBuds app crashes every time I open the settings screen. This is very frustrating!,technical,NEGATIVE,0.9996616840362549
+T01062,"Hello, The PowerDock app crashes every time I open the settings screen.",technical,NEGATIVE,0.9989363551139832
+T00600,"Good morning, The package for order ORD-694792 was delivered to the wrong address. Thanks in advance!",technical,NEGATIVE,0.855771005153656
+T01751,My order ORD-236305 has not arrived yet and the tracking has not changed since February 3. Regards.,shipping,NEGATIVE,0.9869498610496521
+T01041,My order ORD-343844 has not arrived yet and the tracking has not changed since December 1. Worst service ever.,shipping,NEGATIVE,0.9997438788414001
+T00489,"hello, after the update on august 4 my smarthub x2 keeps showing error code e-238. please help as soon as possible.",technical,NEGATIVE,0.9640195369720459
+T00972,After the update on November 26 my SmartHub X2 keeps showing error code E-587. Thanks in advance!,technical,POSITIVE,0.9740481376647949
+T01530,My order ORD-907852 has not arrived yet and the tracking has not changed since February 15. I am really angry about this.,shipping,NEGATIVE,0.9990459084510803
+T01552,URGENT: The FitBand 5 app crashes every time I open the settings screen. Thanks in advance!,technical,NEGATIVE,0.9842928051948547
+T00369,"hi team, i cannot log in because my account is locked after too many attempts. thank you, you are great.",account,POSITIVE,0.6864292621612549
+T01558,"The package for order ORD-521990 was delivered to the wrong address. Thank you, you are great.",shipping,NEGATIVE,0.6612325310707092
+T00045,"Hello, My HomeCam Pro shows error E-896 and the battery drains in one hour.",technical,NEGATIVE,0.9989006519317627
+T00318,"Hello, How do I change the email address on my account from elena22@example.com? Worst service ever.",account,NEGATIVE,0.999789297580719
+T00169,"Good morning, The PowerDock app crashes every time I open the settings screen. Worst service ever.",technical,NEGATIVE,0.99979168176651
+T00276,"Good morning, My credit card was billed $252.49 but my subscription plan should be cheaper. Why is the invoice wrong? Thank you, you are great.",billing,NEGATIVE,0.9656021595001221
+T01352,I need a refund of $300.00 becuase I cancelled my subscription on August 26. Please help as soon as possible.,billing,NEGATIVE,0.9994558691978455
+T01917,"Hi team, The billing page shows an error when I try to download my invoice for June 5. Thanks in advance!",billing,NEGATIVE,0.9949527978897095
+T00855,"Hello, Sync between the mobile app and my AeroBuds stopped working on December 22.",technical,NEGATIVE,0.999446451663971
+T00607,"Good morning, Can you explain the extra fee of $186.00 on my statement from May 27? Thank you, you are great.",billing,POSITIVE,0.999840259552002
+T00876,"URGENT: After the update on March 28 my FitBand 5 keeps showing error code E-844. Thank you, you are great.",technical,POSITIVE,0.9997064471244812
+T01387,I was charged $146.49 twice for order ORD-470281 on November 13. Please fix the invoice. Thanks in advance!,billing,POSITIVE,0.9550886154174805
+T00578,"URGENT: I cannot connect my AeroBuds to the wifi network, it times out after a few seconds. I am really angry about this.",technical,NEGATIVE,0.9995927214622498
+T01202,"Good morning, The package for order ORD-395268 was delivered to the wrogn address. Thank you, you are great.",shipping,POSITIVE,0.9997943043708801
+T01067,"Hi team, I cannot connect my FitBand 5 to the wifi network, it times out after a few seconds. Regards.",technical,NEGATIVE,0.9982942938804626
+T01806,"Hello, After the update on April 18 my AeroBuds keeps showing error code E-789.",technical,NEGATIVE,0.9912588000297546
+T00186,"Hi team, Order ORD-585239 arrived damaged and the PowerDock box was crushed. Regards.",shipping,NEGATIVE,0.999679684638977
+T00583,"I cannot connect my AeroBuds to the wifi network, it times out after a few seconds. Regards.",technical,NEGATIVE,0.9984519481658936
+T01439,The SmartHub X2 app crashes every time I open the settings screen.,technical,NEGATIVE,0.9994286894798279
+T00482,URGENT: My FitBand 5 shows error E-466 and the battery drains in one hour. This is very frustrating!,technical,NEGATIVE,0.999448835849762
+T01537,"hello, order ord-994237 arrived damaged and the fitband 5 box was crushed. regards.",shipping,NEGATIVE,0.9997100234031677
+T00598,"Good morning, Order ORD-907738 arrived damaged and the SmartHub X2 box was crushed. Thanks in advance!",shipping,NEGATIVE,0.998305082321167
+T01584,"Hello, I need a refund of $396.99 because I cancelled my subscription on March 20. Thanks in advance!",billing,NEGATIVE,0.9774288535118103
+T01625,"hello, after the update on june 14 my powerdock keeps showing error code e-855. this is very frustrating!",technical,NEGATIVE,0.9989295601844788
+T01376,"Hi team, My order ORD-444107 has not arrived yet and the tracking has not changed since October 17. Regards.",shipping,NEGATIVE,0.9877070784568787
+T01257,"hi team, the billing page shows an error when i try to download my invoice for july 25. please help as soon as possible.",billing,NEGATIVE,0.9993504881858826
+T00443,"Hi team, I cannot log in because my account is locked after too many attempts. Worst service ever.",account,NEGATIVE,0.9997574687004089
+T00617,"Good morning, The payment for order ORD-490941 failed but $194.49 was still taken from my bank account. Thanks in advance!",billing,NEGATIVE,0.9221000671386719
+T01767,"Hello, I need a refund of $220.00 because I cancelled my subscription on July 14. Thank you, you are great.",billing,POSITIVE,0.9992108345031738
+T00124,please delete my account and all personal data linked to brian20@example.com. please help as soon as possible.,account,NEGATIVE,0.9985565543174744
+T00307,URGENT: When will order ORD-163238 ship? I paid $258.49 for express delivery. Thanks in advance!,billing,POSITIVE,0.6072207093238831

@@ -1,0 +1,1 @@
+{"category":"shipping","confidence":0.852,"entities":[{"label":"ORDER_ID","text":"ORD-777123","start":17,"end":27},{"label":"DATE","text":"May 2","start":72,"end":77}],"sentiment":{"label":"NEGATIVE","score":1.0},"priority":"high"}

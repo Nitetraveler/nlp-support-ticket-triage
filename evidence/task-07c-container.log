@@ -1,0 +1,167 @@
+========== DEPLOY PRODUCTION CONTAINER ==========
+daeb684abf03ccabd0969d0a9ffd488cfe3f9af1e2bb497c330d6d0308952b54
+
+========== WAIT FOR API ==========
+PASS: API ready
+
+========== CONTAINER HEALTH ==========
+{
+  "status": "ok",
+  "classes": [
+    "account",
+    "billing",
+    "shipping",
+    "technical"
+  ],
+  "ner_pipes": [
+    "tok2vec",
+    "tagger",
+    "parser",
+    "attribute_ruler",
+    "lemmatizer",
+    "entity_ruler",
+    "ner"
+  ]
+}
+
+========== SINGLE TICKET ANALYSIS ==========
+{
+  "category": "shipping",
+  "confidence": 0.909,
+  "entities": [
+    {
+      "label": "ORDER_ID",
+      "text": "ORD-583920",
+      "start": 14,
+      "end": 24
+    },
+    {
+      "label": "DEVICE",
+      "text": "HomeCam Pro",
+      "start": 49,
+      "end": 60
+    }
+  ],
+  "sentiment": {
+    "label": "NEGATIVE",
+    "score": 1.0
+  },
+  "priority": "high"
+}
+
+========== BATCH TICKET ANALYSIS ==========
+{
+  "results": [
+    {
+      "category": "shipping",
+      "confidence": 0.857,
+      "entities": [],
+      "sentiment": {
+        "label": "NEGATIVE",
+        "score": 0.998
+      },
+      "priority": "high"
+    },
+    {
+      "category": "account",
+      "confidence": 0.717,
+      "entities": [],
+      "sentiment": {
+        "label": "NEGATIVE",
+        "score": 1.0
+      },
+      "priority": "high"
+    },
+    {
+      "category": "technical",
+      "confidence": 0.889,
+      "entities": [
+        {
+          "label": "DEVICE",
+          "text": "PowerDock",
+          "start": 4,
+          "end": 13
+        }
+      ],
+      "sentiment": {
+        "label": "NEGATIVE",
+        "score": 1.0
+      },
+      "priority": "high"
+    },
+    {
+      "category": "billing",
+      "confidence": 0.93,
+      "entities": [],
+      "sentiment": {
+        "label": "NEGATIVE",
+        "score": 0.974
+      },
+      "priority": "medium"
+    }
+  ]
+}
+
+========== SECURITY VALIDATION ==========
+uid=1000(appuser) gid=1000(appuser) groups=1000(appuser)
+PASS: Non-root runtime
+PASS: Offline configuration
+
+========== INVALID INPUT VALIDATION ==========
+PASS: HTTP 422 validation
+
+========== BENCHMARK 10 REQUESTS ==========
+Request 01: 123.95 ms
+Request 02: 82.97 ms
+Request 03: 85.04 ms
+Request 04: 80.41 ms
+Request 05: 96.74 ms
+Request 06: 136.23 ms
+Request 07: 124.97 ms
+Request 08: 122.86 ms
+Request 09: 118.62 ms
+Request 10: 115.30 ms
+{
+  "requests": 10,
+  "successful": 10,
+  "mean_ms": 108.70901570010574,
+  "median_ms": 116.96230450002076,
+  "p95_ms": 131.15989905015795,
+  "min_ms": 80.41317900006106,
+  "max_ms": 136.22816400038573,
+  "samples_ms": [
+    123.94658399989567,
+    82.9667400003018,
+    85.04422300029546,
+    80.41317900006106,
+    96.74341400022968,
+    136.22816400038573,
+    124.96535299987954,
+    122.85789099996691,
+    118.62427200003367,
+    115.30033700000786
+  ]
+}
+PASS: 10/10 successful requests
+
+========== VERIFY API RESPONSES ==========
+PASS: Container health
+PASS: Classification
+PASS: Entity extraction
+PASS: Priority rules
+PASS: All four batch categories
+
+========== CONTAINER RESOURCE UTILIZATION ==========
+CONTAINER ID   NAME         CPU %     MEM USAGE / LIMIT   MEM %     NET I/O           BLOCK I/O     PIDS
+daeb684abf03   ticket-api   0.17%     581.6MiB / 3GiB     18.93%    12.6kB / 11.5kB   29.3MB / 0B   7
+
+CONTAINER ID   IMAGE                COMMAND                  CREATED          STATUS          PORTS                      NAMES
+daeb684abf03   ticket-nlp-api:1.0   "uvicorn app:app --h…"   10 seconds ago   Up 10 seconds   127.0.0.1:8080->8000/tcp   ticket-api
+
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       1.7Gi       234Mi        15Mi       2.1Gi       2.0Gi
+Swap:          4.0Gi       549Mi       3.5Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   29G   20G  8.5G  70% /
+
+========== TASK 7 ALL CHECKS PASSED ==========

@@ -1,0 +1,156 @@
+{
+  "raw_leaked_test_rows": 27,
+  "raw_test_rows": 400,
+  "cv_results": {
+    "MultinomialNB": {
+      "mean": 0.9696110425892158,
+      "std": 0.009489361916773695,
+      "folds": [
+        0.9823318025607021,
+        0.9698189053166818,
+        0.972695090753167,
+        0.9702841322427718,
+        0.9529252820727562
+      ]
+    },
+    "LogisticRegression": {
+      "mean": 0.9696110425892158,
+      "std": 0.009489361916773695,
+      "folds": [
+        0.9823318025607021,
+        0.9698189053166818,
+        0.972695090753167,
+        0.9702841322427718,
+        0.9529252820727562
+      ]
+    },
+    "LinearSVC": {
+      "mean": 0.9696110425892158,
+      "std": 0.009489361916773695,
+      "folds": [
+        0.9823318025607021,
+        0.9698189053166818,
+        0.972695090753167,
+        0.9702841322427718,
+        0.9529252820727562
+      ]
+    }
+  },
+  "best_cv_macro_f1": 0.9696110425892158,
+  "classification_report": {
+    "account": {
+      "precision": 0.9555555555555556,
+      "recall": 0.9555555555555556,
+      "f1-score": 0.9555555555555556,
+      "support": 45.0
+    },
+    "billing": {
+      "precision": 0.9833333333333333,
+      "recall": 0.9752066115702479,
+      "f1-score": 0.979253112033195,
+      "support": 121.0
+    },
+    "shipping": {
+      "precision": 0.9770114942528736,
+      "recall": 0.9883720930232558,
+      "f1-score": 0.9826589595375722,
+      "support": 86.0
+    },
+    "technical": {
+      "precision": 0.984251968503937,
+      "recall": 0.984251968503937,
+      "f1-score": 0.984251968503937,
+      "support": 127.0
+    },
+    "accuracy": 0.978891820580475,
+    "macro avg": {
+      "precision": 0.9750380879114249,
+      "recall": 0.9758465571632491,
+      "f1-score": 0.9754298989075649,
+      "support": 379.0
+    },
+    "weighted avg": {
+      "precision": 0.9789085008946713,
+      "recall": 0.978891820580475,
+      "f1-score": 0.9788873273779626,
+      "support": 379.0
+    }
+  },
+  "labels": [
+    "account",
+    "billing",
+    "shipping",
+    "technical"
+  ],
+  "confusion_matrix": [
+    [
+      43,
+      0,
+      1,
+      1
+    ],
+    [
+      2,
+      118,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      85,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      125
+    ]
+  ],
+  "top_features": {
+    "account": [
+      "account",
+      "email",
+      "com",
+      "example",
+      "codes",
+      "two"
+    ],
+    "billing": [
+      "invoice",
+      "of",
+      "subscription",
+      "99",
+      "fix",
+      "charged"
+    ],
+    "shipping": [
+      "delivered",
+      "ord",
+      "order",
+      "arrived",
+      "has",
+      "express"
+    ],
+    "technical": [
+      "app",
+      "update",
+      "error",
+      "code",
+      "showing",
+      "after"
+    ]
+  },
+  "class_weight_experiment": {
+    "None": {
+      "account_recall": 0.9555555555555556,
+      "macro_f1": 0.9754298989075649
+    },
+    "balanced": {
+      "account_recall": 0.9555555555555556,
+      "macro_f1": 0.9754298989075649
+    }
+  },
+  "misclassified_count": 8
+}

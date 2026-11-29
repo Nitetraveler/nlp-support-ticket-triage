@@ -1,0 +1,71 @@
+========== TASK 6B: SEMANTIC SEARCH ==========
+Loading: sentence-transformers/all-MiniLM-L6-v2
+/home/ubuntu/nlp-lab/.venv/lib/python3.12/site-packages/huggingface_hub/file_download.py:1132: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+
+========== GENERATE SENTENCE EMBEDDINGS ==========
+Batches:   0%|          | 0/30 [00:00<?, ?it/s]Batches:   3%|▎         | 1/30 [00:01<00:56,  1.95s/it]Batches:   7%|▋         | 2/30 [00:02<00:33,  1.18s/it]Batches:  10%|█         | 3/30 [00:03<00:24,  1.10it/s]Batches:  13%|█▎        | 4/30 [00:03<00:21,  1.21it/s]Batches:  17%|█▋        | 5/30 [00:04<00:19,  1.30it/s]Batches:  20%|██        | 6/30 [00:05<00:21,  1.11it/s]Batches:  23%|██▎       | 7/30 [00:06<00:22,  1.02it/s]Batches:  27%|██▋       | 8/30 [00:07<00:18,  1.18it/s]Batches:  30%|███       | 9/30 [00:08<00:16,  1.25it/s]Batches:  33%|███▎      | 10/30 [00:08<00:14,  1.35it/s]Batches:  37%|███▋      | 11/30 [00:09<00:12,  1.50it/s]Batches:  40%|████      | 12/30 [00:09<00:11,  1.53it/s]Batches:  43%|████▎     | 13/30 [00:10<00:10,  1.62it/s]Batches:  47%|████▋     | 14/30 [00:10<00:09,  1.69it/s]Batches:  50%|█████     | 15/30 [00:11<00:08,  1.70it/s]Batches:  53%|█████▎    | 16/30 [00:11<00:07,  1.77it/s]Batches:  57%|█████▋    | 17/30 [00:12<00:07,  1.76it/s]Batches:  60%|██████    | 18/30 [00:13<00:06,  1.83it/s]Batches:  63%|██████▎   | 19/30 [00:13<00:05,  1.88it/s]Batches:  67%|██████▋   | 20/30 [00:14<00:05,  1.87it/s]Batches:  70%|███████   | 21/30 [00:14<00:04,  1.84it/s]Batches:  73%|███████▎  | 22/30 [00:15<00:04,  1.88it/s]Batches:  77%|███████▋  | 23/30 [00:15<00:03,  1.91it/s]Batches:  80%|████████  | 24/30 [00:16<00:03,  1.84it/s]Batches:  83%|████████▎ | 25/30 [00:16<00:02,  1.93it/s]Batches:  87%|████████▋ | 26/30 [00:17<00:02,  1.37it/s]Batches:  90%|█████████ | 27/30 [00:18<00:02,  1.31it/s]Batches:  93%|█████████▎| 28/30 [00:19<00:01,  1.51it/s]Batches:  97%|█████████▋| 29/30 [00:19<00:00,  1.73it/s]Batches: 100%|██████████| 30/30 [00:19<00:00,  2.12it/s]Batches: 100%|██████████| 30/30 [00:19<00:00,  1.51it/s]
+Encoded 1895 tickets -> (1895, 384) in 19.9s
+
+========== PARAPHRASED QUERY COMPARISON ==========
+
+Query (shipping): I am still waiting for my purchase to show up at my door
+  tfidf hit@5=0.00 top1 0.244 [billing] The payemnt for order ORD-908713 failed but $332.49 was stil
+  embed hit@5=1.00 top1 0.417 [shipping] My order ORD-295545 has not arrived yet and the tracking has
+
+Query (billing): you took money from me two times
+  tfidf hit@5=1.00 top1 0.222 [billing] The payemnt for order ORD-908713 failed but $332.49 was stil
+  embed hit@5=1.00 top1 0.359 [billing] Good morning, Can you explain the extra fee of $42.00 on my 
+
+Query (technical): the gadget freezes and reboots by itself
+  tfidf hit@5=0.40 top1 0.000 [technical] Good morning, Sync between the mobile app and my SmartHub X2
+  embed hit@5=1.00 top1 0.500 [technical] Hi team, The PowerDock app crashes every time I open the set
+
+Query (account): I would like to close my profile and erase my information
+  tfidf hit@5=0.20 top1 0.000 [technical] Good morning, Sync between the mobile app and my SmartHub X2
+  embed hit@5=1.00 top1 0.609 [account] Please delete my account and all personal data linked to bri
+
+Mean hit@5: TF-IDF=0.40 embeddings=1.00
+
+========== EMBEDDING CLASSIFIER COMPARISON ==========
+Test macro-F1 TF-IDF+LR: 0.9754 MiniLM embeddings+LR: 0.9754
+PASS: Semantic search report saved
+PASS: Embedding classifier evaluated
+PASS: Task 6 written answers
+
+========== VERIFY EMBEDDING ARTIFACTS ==========
+Shape: (1895, 384)
+Data type: float32
+First vector norm: 1.0
+TF-IDF mean hit@5: 0.39999999999999997
+MiniLM mean hit@5: 1.0
+PASS: Embedding dimensions
+PASS: All vectors finite
+PASS: All vectors normalized
+PASS: Identical classifier split
+PASS: Four semantic search queries
+PASS: Semantic retrieval improvement
+
+========== VERIFY TASK 6 DELIVERABLES ==========
+PASS: sentiment.py
+PASS: semantic_search.py
+PASS: data/embeddings.npy
+PASS: models/sentiment/model.safetensors
+PASS: reports/sentiment-metrics.json
+PASS: reports/semantic-search-metrics.json
+PASS: reports/sentiment-scored.csv
+PASS: answers.txt
+
+========== RESOURCE CHECK ==========
+4.0K	models/metrics.json
+15M	models/ner_pipeline
+257M	models/sentiment
+32K	models/ticket_clf.joblib
+2.8M	data/embeddings.npy
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       1.7Gi       665Mi        15Mi       1.7Gi       2.1Gi
+Swap:          4.0Gi       2.5Mi       4.0Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   29G   15G   14G  53% /
+
+========== TASK 6 EXECUTION CHECKS PASSED ==========

@@ -1,0 +1,9 @@
+text,true,pred
+"The apyment for order ORD-254532 failed but $266.49 was still taken from my bank account. Thank you, you are great.",technical,billing
+"Hi team, I cannot connect my PowerDock to the wifi network, it times out after a few seconds. Regards.",account,technical
+Sync between the mobile app and my PowerDock stopped working on November 22. Please help as soon as possible.,billing,technical
+URGENT: My credit card was billed $103.00 but my subscription plan should be cheaper. Why is the invoice wrong?,shipping,billing
+Please delete my account and all personal data linked to farid84@example.com.,billing,account
+"Hi team, The courier says my PowerDock was delivered but I never received the parcel. I am really angry about this.",account,shipping
+"Hello, The courier says my HomeCam Pro was delivered but I never received the parcel. Worst serivce ever.",technical,shipping
+"good morning, i cannot log in because my account is locked after too many attempts. thanks in advance!",billing,account

@@ -1,0 +1,273 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_shape": [
+    1895,
+    384
+  ],
+  "encoding_seconds": 19.860889284999985,
+  "tickets_per_second": 95.41365307500133,
+  "mean_tfidf_hit_at_5": 0.39999999999999997,
+  "mean_embedding_hit_at_5": 1.0,
+  "tfidf_macro_f1": 0.9754,
+  "embedding_macro_f1": 0.9754298989075649,
+  "n_train": 1516,
+  "n_test": 379,
+  "queries": [
+    {
+      "query": "I am still waiting for my purchase to show up at my door",
+      "expected_category": "shipping",
+      "tfidf": {
+        "hit_at_5": 0.0,
+        "top_results": [
+          {
+            "score": 0.2436544386379672,
+            "category": "billing",
+            "text": "The payemnt for order ORD-908713 failed but $332.49 was still taken from my bank account."
+          },
+          {
+            "score": 0.2249090166553014,
+            "category": "billing",
+            "text": "The payment for order ORD-921414 failed but $361.99 was still taken from my bank account."
+          },
+          {
+            "score": 0.2249090166553014,
+            "category": "billing",
+            "text": "The payment for order ORD-579404 failed but $356.00 was still taken from my bank account."
+          },
+          {
+            "score": 0.2249090166553014,
+            "category": "billing",
+            "text": "The payment for order ORD-975126 failed but $26.49 was still taken from my bank account."
+          },
+          {
+            "score": 0.2249090166553014,
+            "category": "billing",
+            "text": "The payment for order ORD-478356 failed but $83.00 was still taken from my bank account."
+          }
+        ]
+      },
+      "embed": {
+        "hit_at_5": 1.0,
+        "top_results": [
+          {
+            "score": 0.41717973351478577,
+            "category": "shipping",
+            "text": "My order ORD-295545 has not arrived yet and the tracking has not changed since October 24. I am really angry about this."
+          },
+          {
+            "score": 0.41014760732650757,
+            "category": "shipping",
+            "text": "Good morning, When will order ORD-999389 ship? I paid $129.99 for express delivery. This is very frustrating!"
+          },
+          {
+            "score": 0.40860486030578613,
+            "category": "shipping",
+            "text": "when will order ord-671938 ship? i paid $320.00 for express delivery. i am really angry about this."
+          },
+          {
+            "score": 0.40782395005226135,
+            "category": "shipping",
+            "text": "urgent: the courier says my homecam pro was delivered but i never received the parcel. thanks in advance!"
+          },
+          {
+            "score": 0.40782395005226135,
+            "category": "shipping",
+            "text": "URGENT: The courier says my HomeCam Pro was delivered but I never received the parcel. Thanks in advance!"
+          }
+        ]
+      }
+    },
+    {
+      "query": "you took money from me two times",
+      "expected_category": "billing",
+      "tfidf": {
+        "hit_at_5": 1.0,
+        "top_results": [
+          {
+            "score": 0.22199535284048266,
+            "category": "billing",
+            "text": "The payemnt for order ORD-908713 failed but $332.49 was still taken from my bank account."
+          },
+          {
+            "score": 0.20491626086724415,
+            "category": "billing",
+            "text": "The payment for order ORD-921414 failed but $361.99 was still taken from my bank account."
+          },
+          {
+            "score": 0.20491626086724415,
+            "category": "billing",
+            "text": "The payment for order ORD-579404 failed but $356.00 was still taken from my bank account."
+          },
+          {
+            "score": 0.20491626086724415,
+            "category": "billing",
+            "text": "The payment for order ORD-478356 failed but $83.00 was still taken from my bank account."
+          },
+          {
+            "score": 0.20491626086724415,
+            "category": "billing",
+            "text": "The payment for order ORD-975126 failed but $26.49 was still taken from my bank account."
+          }
+        ]
+      },
+      "embed": {
+        "hit_at_5": 1.0,
+        "top_results": [
+          {
+            "score": 0.3593398332595825,
+            "category": "billing",
+            "text": "Good morning, Can you explain the extra fee of $42.00 on my statement frmo January 2?"
+          },
+          {
+            "score": 0.3582425117492676,
+            "category": "billing",
+            "text": "urgent: can you explain the extra fee of $392.99 on my statement from january 22? i am really angry about this."
+          },
+          {
+            "score": 0.3531416356563568,
+            "category": "billing",
+            "text": "Can you explain the extra fee of $314.49 on my statement from March 2? Thakn you, you are great."
+          },
+          {
+            "score": 0.3478490114212036,
+            "category": "billing",
+            "text": "hello, the payment for order ord-388792 failed but $24.00 was still taken from my bank account. i am really angry about this."
+          },
+          {
+            "score": 0.3444599509239197,
+            "category": "billing",
+            "text": "Hello, I was charged $378.00 twice for order ORD-465249 on May 11. Please fix the invoice. I am really angry about this."
+          }
+        ]
+      }
+    },
+    {
+      "query": "the gadget freezes and reboots by itself",
+      "expected_category": "technical",
+      "tfidf": {
+        "hit_at_5": 0.4,
+        "top_results": [
+          {
+            "score": 0.0,
+            "category": "technical",
+            "text": "Good morning, Sync between the mobile app and my SmartHub X2 stopped working on July 18. Thank you, you are great."
+          },
+          {
+            "score": 0.0,
+            "category": "account",
+            "text": "good morning, how do i change the email address on my account from brian26@example.com? regards."
+          },
+          {
+            "score": 0.0,
+            "category": "technical",
+            "text": "Hello, After the update on July 12 my AeroBuds keeps showing error code E-862. Thanks in advance!"
+          },
+          {
+            "score": 0.0,
+            "category": "billing",
+            "text": "The payment for order ORD-218710 failed but $286.99 was still taken from my bank account. Please help as soon as possible."
+          },
+          {
+            "score": 0.0,
+            "category": "shipping",
+            "text": "The package for order ORD-250861 was delivered to the wrong address. Regards."
+          }
+        ]
+      },
+      "embed": {
+        "hit_at_5": 1.0,
+        "top_results": [
+          {
+            "score": 0.5003740787506104,
+            "category": "technical",
+            "text": "Hi team, The PowerDock app crashes every time I open the settings screen. Worst service ever."
+          },
+          {
+            "score": 0.4933158755302429,
+            "category": "technical",
+            "text": "Hi team, The PowerDock app crashes every time I open the settings screen. This is very frustrating!"
+          },
+          {
+            "score": 0.49178874492645264,
+            "category": "technical",
+            "text": "oGod morning, The PowerDock app crashes every time I open the settings screen. Please help as soon as possible."
+          },
+          {
+            "score": 0.49068236351013184,
+            "category": "technical",
+            "text": "hi team, the powerdock app crashes every time i open the settings screen."
+          },
+          {
+            "score": 0.48920029401779175,
+            "category": "technical",
+            "text": "Good morning, The PowerDock app crashes every time I open the settings screen."
+          }
+        ]
+      }
+    },
+    {
+      "query": "I would like to close my profile and erase my information",
+      "expected_category": "account",
+      "tfidf": {
+        "hit_at_5": 0.2,
+        "top_results": [
+          {
+            "score": 0.0,
+            "category": "technical",
+            "text": "Good morning, Sync between the mobile app and my SmartHub X2 stopped working on July 18. Thank you, you are great."
+          },
+          {
+            "score": 0.0,
+            "category": "account",
+            "text": "good morning, how do i change the email address on my account from brian26@example.com? regards."
+          },
+          {
+            "score": 0.0,
+            "category": "technical",
+            "text": "Hello, After the update on July 12 my AeroBuds keeps showing error code E-862. Thanks in advance!"
+          },
+          {
+            "score": 0.0,
+            "category": "billing",
+            "text": "The payment for order ORD-218710 failed but $286.99 was still taken from my bank account. Please help as soon as possible."
+          },
+          {
+            "score": 0.0,
+            "category": "shipping",
+            "text": "The package for order ORD-250861 was delivered to the wrong address. Regards."
+          }
+        ]
+      },
+      "embed": {
+        "hit_at_5": 1.0,
+        "top_results": [
+          {
+            "score": 0.6086851358413696,
+            "category": "account",
+            "text": "Please delete my account and all personal data linked to brian76@example.com. Please help as soon as possible."
+          },
+          {
+            "score": 0.5985605716705322,
+            "category": "account",
+            "text": "please delete my account and all personal data linked to brian20@example.com. please help as soon as possible."
+          },
+          {
+            "score": 0.5948325395584106,
+            "category": "account",
+            "text": "Please delete my account and all personal data linked to grace78@example.com. Please help as soon as possible."
+          },
+          {
+            "score": 0.5916060209274292,
+            "category": "account",
+            "text": "Please delete my account and all personal data linked to brian3@example.com. Please help as soon as possible."
+          },
+          {
+            "score": 0.5788462162017822,
+            "category": "account",
+            "text": "Please delete my account and all personal data linked to divya8@example.com. Please help as soon as possible."
+          }
+        ]
+      }
+    }
+  ]
+}

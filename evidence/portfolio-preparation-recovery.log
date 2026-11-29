@@ -1,0 +1,330 @@
+========== RESTORE PINNED NUMPY ==========
+Collecting numpy==1.26.4
+  Downloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 61.0/61.0 kB 8.4 MB/s eta 0:00:00
+Collecting contourpy==1.2.1
+  Downloading contourpy-1.2.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.8 kB)
+Requirement already satisfied: matplotlib==3.8.4 in ./.venv/lib/python3.12/site-packages (3.8.4)
+Requirement already satisfied: seaborn==0.13.2 in ./.venv/lib/python3.12/site-packages (0.13.2)
+Requirement already satisfied: cycler>=0.10 in ./.venv/lib/python3.12/site-packages (from matplotlib==3.8.4) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in ./.venv/lib/python3.12/site-packages (from matplotlib==3.8.4) (4.69.1)
+Requirement already satisfied: kiwisolver>=1.3.1 in ./.venv/lib/python3.12/site-packages (from matplotlib==3.8.4) (1.5.1)
+Requirement already satisfied: packaging>=20.0 in ./.venv/lib/python3.12/site-packages (from matplotlib==3.8.4) (26.4)
+Requirement already satisfied: pillow>=8 in ./.venv/lib/python3.12/site-packages (from matplotlib==3.8.4) (13.0.0)
+Requirement already satisfied: pyparsing>=2.3.1 in ./.venv/lib/python3.12/site-packages (from matplotlib==3.8.4) (3.3.3)
+Requirement already satisfied: python-dateutil>=2.7 in ./.venv/lib/python3.12/site-packages (from matplotlib==3.8.4) (4.0.0)
+Requirement already satisfied: pandas>=1.2 in ./.venv/lib/python3.12/site-packages (from seaborn==0.13.2) (2.2.2)
+Requirement already satisfied: pytz>=2020.1 in ./.venv/lib/python3.12/site-packages (from pandas>=1.2->seaborn==0.13.2) (2026.6)
+Requirement already satisfied: tzdata>=2022.7 in ./.venv/lib/python3.12/site-packages (from pandas>=1.2->seaborn==0.13.2) (2026.6)
+Downloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.0/18.0 MB 255.7 MB/s eta 0:00:00
+Downloading contourpy-1.2.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (309 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 309.2/309.2 kB 273.4 MB/s eta 0:00:00
+Installing collected packages: numpy, contourpy
+  Attempting uninstall: numpy
+    Found existing installation: numpy 2.5.5
+    Uninstalling numpy-2.5.5:
+      Successfully uninstalled numpy-2.5.5
+  Attempting uninstall: contourpy
+    Found existing installation: contourpy 1.4.0
+    Uninstalling contourpy-1.4.0:
+      Successfully uninstalled contourpy-1.4.0
+Successfully installed contourpy-1.2.1 numpy-1.26.4
+
+========== VERIFY DEPENDENCY INTEGRITY ==========
+No broken requirements found.
+
+========== VERIFY ALL ML LIBRARIES ==========
+numpy 1.26.4
+scipy 1.11.4
+pandas 2.2.2
+sklearn 1.4.2
+spacy 3.7.4
+torch 2.2.2+cpu
+transformers 4.40.2
+matplotlib 3.8.4
+seaborn 0.13.2
+contourpy 1.2.1
+PASS: Original ML environment restored
+PASS: Visualization libraries compatible
+
+========== RECORD PORTFOLIO DEPENDENCIES ==========
+
+========== REVALIDATE ALL SEVEN LAB TASKS ==========
+PASS  Task 1: preprocessing module passes unit tests
+PASS  Task 2: corpus and gold entities generated
+PASS  Task 3: TF-IDF similarity search works
+PASS  Task 4: classifier saved, macro-F1 >= 0.85
+PASS  Task 5: hybrid NER pipeline saved and correct
+PASS  Task 6: offline sentiment + embeddings exist
+PASS  Task 7: containerized API healthy and valid
+----------------------------------------
+Passed: 7  Failed: 0
+
+========== PREPARE PORTFOLIO DIRECTORIES ==========
+
+========== INITIALIZE GIT REPOSITORY ==========
+Initialized empty Git repository in /home/ubuntu/nlp-lab/.git/
+Updated Git hooks.
+Git LFS initialized.
+Tracking "models/sentiment/model.safetensors"
+
+========== CONFIGURE GIT IGNORE ==========
+
+========== VERIFY LARGE MODEL TRACKING ==========
+git-lfs/3.4.1 (GitHub; linux amd64; go 1.22.2)
+models/sentiment/model.safetensors filter=lfs diff=lfs merge=lfs -text
+models/sentiment/model.safetensors: filter: lfs
+
+========== REPORT INVENTORY ==========
+reports/api-container-batch.json
+reports/api-container-health.json
+reports/api-container-single.json
+reports/api-latency-1.0.json
+reports/api-local-batch.json
+reports/api-local-health.json
+reports/api-local-single.json
+reports/api-v1.1-bert.json
+reports/api-v1.1-tfidf.json
+reports/baseline-training-time.json
+reports/bert-errors.csv
+reports/bert-metrics.json
+reports/bert-training.log
+reports/challenge-comparison.txt
+reports/classifier-errors.csv
+reports/classifier-report.json
+reports/classifier-training.log
+reports/docker-build-1.0.log
+reports/docker-build-1.1.log
+reports/docker-image-size-1.0.txt
+reports/docker-image-size-1.1.txt
+reports/docker-images-before-challenge.txt
+reports/docker-runtime-1.0.log
+reports/docker-runtime-1.1.log
+reports/docker-stats-1.0.txt
+reports/docker-stats-1.1.txt
+reports/dual-engine-benchmark.json
+reports/eda.json
+reports/eda.log
+reports/final-bert-response.json
+reports/grid-search.csv
+reports/near_dupes.json
+reports/near_dupes.log
+reports/ner-evaluation.log
+reports/ner-metrics.json
+reports/semantic-search-metrics.json
+reports/semantic-search.log
+reports/sentiment-metrics.json
+reports/sentiment-scored.csv
+reports/sentiment.log
+reports/similarity.log
+
+========== MODEL INVENTORY ==========
+models/metrics.json
+models/ner_pipeline/attribute_ruler/patterns
+models/ner_pipeline/config.cfg
+models/ner_pipeline/entity_ruler/cfg
+models/ner_pipeline/entity_ruler/patterns.jsonl
+models/ner_pipeline/lemmatizer/lookups/lookups.bin
+models/ner_pipeline/meta.json
+models/ner_pipeline/ner/cfg
+models/ner_pipeline/ner/model
+models/ner_pipeline/ner/moves
+models/ner_pipeline/parser/cfg
+models/ner_pipeline/parser/model
+models/ner_pipeline/parser/moves
+models/ner_pipeline/senter/cfg
+models/ner_pipeline/senter/model
+models/ner_pipeline/tagger/cfg
+models/ner_pipeline/tagger/model
+models/ner_pipeline/tok2vec/cfg
+models/ner_pipeline/tok2vec/model
+models/ner_pipeline/tokenizer
+models/ner_pipeline/vocab/key2row
+models/ner_pipeline/vocab/lookups.bin
+models/ner_pipeline/vocab/strings.json
+models/ner_pipeline/vocab/vectors
+models/ner_pipeline/vocab/vectors.cfg
+models/sentiment/config.json
+models/sentiment/model.safetensors
+models/sentiment/special_tokens_map.json
+models/sentiment/tokenizer.json
+models/sentiment/tokenizer_config.json
+models/sentiment/vocab.txt
+models/ticket_bert/config.json
+models/ticket_bert/model.safetensors
+models/ticket_bert/special_tokens_map.json
+models/ticket_bert/tokenizer.json
+models/ticket_bert/tokenizer_config.json
+models/ticket_bert/training_args.bin
+models/ticket_bert/vocab.txt
+models/ticket_clf.joblib
+
+========== REPORT SCHEMAS ==========
+
+reports/api-container-batch.json
+  results: list
+
+reports/api-container-health.json
+  status: str
+  classes: list
+  ner_pipes: list
+
+reports/api-container-single.json
+  category: str
+  confidence: float
+  entities: list
+  sentiment: dict
+  priority: str
+
+reports/api-latency-1.0.json
+  requests: int
+  successful: int
+  mean_ms: float
+  median_ms: float
+  p95_ms: float
+  min_ms: float
+  max_ms: float
+  samples_ms: list
+
+reports/api-local-batch.json
+  results: list
+
+reports/api-local-health.json
+  status: str
+  classes: list
+  ner_pipes: list
+
+reports/api-local-single.json
+  category: str
+  confidence: float
+  entities: list
+  sentiment: dict
+  priority: str
+
+reports/api-v1.1-bert.json
+  category: str
+  confidence: float
+  entities: list
+  sentiment: dict
+  priority: str
+
+reports/api-v1.1-tfidf.json
+  category: str
+  confidence: float
+  entities: list
+  sentiment: dict
+  priority: str
+
+reports/baseline-training-time.json
+  training_seconds: float
+  accuracy: float
+  macro_f1: float
+  n_train: int
+  n_test: int
+  scope: str
+
+reports/bert-metrics.json
+  model: str
+  device: str
+  epochs: int
+  batch_size: int
+  learning_rate: float
+  max_length: int
+  n_train: int
+  n_test: int
+  training_seconds: float
+  accuracy: float
+  macro_f1: float
+  labels: list
+  confusion_matrix: list
+  training_metrics: dict
+  training_history: list
+  classification_report: dict
+
+reports/classifier-report.json
+  raw_leaked_test_rows: int
+  raw_test_rows: int
+  cv_results: dict
+  best_cv_macro_f1: float
+  classification_report: dict
+  labels: list
+  confusion_matrix: list
+  top_features: dict
+  class_weight_experiment: dict
+  misclassified_count: int
+
+reports/dual-engine-benchmark.json
+  tfidf: dict
+  bert: dict
+
+reports/eda.json
+  rows: int
+  class_counts: dict
+  duplicates: int
+  conflicting_texts: int
+  vocabulary_size: int
+  hapax: int
+  unigrams: dict
+  bigrams: list
+  mean_lengths: dict
+
+reports/final-bert-response.json
+  category: str
+  confidence: float
+  entities: list
+  sentiment: dict
+  priority: str
+
+reports/near_dupes.json
+  threshold: float
+  pair_count: int
+  conflicting_pairs: int
+  examples: list
+
+reports/ner-metrics.json
+  baseline: dict
+  hybrid: dict
+  case_sensitive: dict
+  money_errors: list
+
+reports/semantic-search-metrics.json
+  model: str
+  embedding_shape: list
+  encoding_seconds: float
+  tickets_per_second: float
+  mean_tfidf_hit_at_5: float
+  mean_embedding_hit_at_5: float
+  tfidf_macro_f1: float
+  embedding_macro_f1: float
+  n_train: int
+  n_test: int
+  queries: list
+
+reports/sentiment-metrics.json
+  model: str
+  device: str
+  n_tickets: int
+  duration_seconds: float
+  tickets_per_second: float
+  negative_share_by_category: dict
+  sentiment_counts: dict
+  samples: list
+
+========== RECORD FINAL DEPENDENCIES ==========
+
+========== VERIFY GITHUB CONNECTIVITY ==========
+HTTP/2 200 
+date: Sun, 29 Nov 2026 09:19:13 GMT
+content-type: text/html; charset=utf-8
+vary: X-PJAX, X-PJAX-Container, Turbo-Visit, Turbo-Frame, X-Requested-With, X-GitHub-Client-Version, Accept-Language, Sec-Fetch-Site,Accept-Encoding, Accept, X-Requested-With
+content-language: en-US
+
+========== RESOURCE STATUS ==========
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       1.6Gi       533Mi        15Mi       1.9Gi       2.1Gi
+Swap:          4.0Gi       751Mi       3.3Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   29G   22G  6.4G  78% /
+
+========== PORTFOLIO PREPARATION ALL PASSED ==========

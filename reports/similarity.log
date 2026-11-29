@@ -1,0 +1,26 @@
+Documents after de-duplication: 1895
+BoW matrix   : (1895, 304), density=0.0344
+TF-IDF matrix: (1895, 831), density=0.0237
+
+IDF weights:
+  order           2.265
+  not             2.814
+  crash           4.204
+  password        4.992
+  wrong address   4.026
+  orderidtoken    2.243
+
+Query: package delivered to the wrong address
+  0.799 [shipping] The package for order ORD-239960 was delivered to the wrong address.
+  0.799 [shipping] the package for order ord-836578 was delivered to the wrong address.
+  0.799 [shipping] The package for order ORD-925779 was delivered to the wrong address.
+
+Query: app keeps crashing after the update
+  0.248 [technical] The PowerDock app crashes every time I open the settings screen.
+  0.248 [technical] The AeroBuds app crashes every time I open the settings screen.
+  0.245 [technical] the fitband 5 app crashes every itme i open the settings screen. regards.
+
+Query: I am still waiting for my purchase to show up at my door
+  0.244 [billing] The payemnt for order ORD-908713 failed but $332.49 was still taken from my bank
+  0.225 [billing] The payment for order ORD-921414 failed but $361.99 was still taken from my bank
+  0.225 [billing] The payment for order ORD-579404 failed but $356.00 was still taken from my bank

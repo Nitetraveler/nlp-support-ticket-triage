@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+export OMP_NUM_THREADS=2
+export MKL_NUM_THREADS=2
+export OPENBLAS_NUM_THREADS=2
+export NUMEXPR_NUM_THREADS=2
+export TOKENIZERS_PARALLELISM=false
+export NLTK_DATA="$HOME/nltk_data"
+export PYTHONUNBUFFERED=1

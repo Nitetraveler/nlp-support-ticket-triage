@@ -1,0 +1,218 @@
+========== VERIFY FINAL LAB VALIDATION ==========
+PASS  Task 1: preprocessing module passes unit tests
+PASS  Task 2: corpus and gold entities generated
+PASS  Task 3: TF-IDF similarity search works
+PASS  Task 4: classifier saved, macro-F1 >= 0.85
+PASS  Task 5: hybrid NER pipeline saved and correct
+PASS  Task 6: offline sentiment + embeddings exist
+PASS  Task 7: containerized API healthy and valid
+----------------------------------------
+Passed: 7  Failed: 0
+
+========== VERIFY GRAPHICS COUNT ==========
+PASS: All 30 graphics preserved
+
+========== VERIFY GIT LFS CONFIGURATION ==========
+models/sentiment/model.safetensors: filter: lfs
+
+========== REVIEW GIT FILE INVENTORY ==========
+.dockerignore
+.gitattributes
+.gitignore
+AUTHORS.md
+Dockerfile
+README.md
+answers.txt
+app.py
+data/embeddings.npy
+data/entities.jsonl
+data/tickets.csv
+docs/api-reference.md
+docs/lab-deviations.md
+docs/model-card.md
+docs/reproduction.md
+docs/security.md
+eda.py
+evidence/Dockerfile-v1.0
+evidence/Dockerfile.before-fix
+evidence/additional-final-validation.log
+evidence/answers-before-final-review.txt
+evidence/app-v1.0.py
+evidence/challenge-bert-training.log
+evidence/challenge-dual-engine.log
+evidence/challenge-final-validation.log
+evidence/docker-build-1.0-failed.log
+evidence/environment-setup.log
+evidence/final-documentation-review.log
+evidence/final-pip-freeze.txt
+evidence/kernel-version.txt
+evidence/official-validation.log
+evidence/pip-freeze.txt
+evidence/portfolio-documentation.log
+evidence/portfolio-graphics.log
+evidence/portfolio-preparation-recovery.log
+evidence/portfolio-preparation.log
+evidence/pre-transformer-validation.log
+evidence/precommit-security-review.log
+evidence/python-version.txt
+evidence/pytorch-install.log
+evidence/task-01-recovery.log
+evidence/task-04.log
+evidence/task-05.log
+evidence/task-06a-sentiment.log
+evidence/task-06b-semantic.log
+evidence/task-07a-local-api.log
+evidence/task-07b-docker-build.log
+evidence/task-07c-container.log
+evidence/task-07d-docker-recovery.log
+evidence/tasks-01-03.log
+evidence/tasks-02-03.log
+finetune.py
+generate_tickets.py
+lab-env.sh
+models/metrics.json
+models/ner_pipeline/attribute_ruler/patterns
+models/ner_pipeline/config.cfg
+models/ner_pipeline/entity_ruler/cfg
+models/ner_pipeline/entity_ruler/patterns.jsonl
+models/ner_pipeline/lemmatizer/lookups/lookups.bin
+models/ner_pipeline/meta.json
+models/ner_pipeline/ner/cfg
+models/ner_pipeline/ner/model
+models/ner_pipeline/ner/moves
+models/ner_pipeline/parser/cfg
+models/ner_pipeline/parser/model
+models/ner_pipeline/parser/moves
+models/ner_pipeline/senter/cfg
+models/ner_pipeline/senter/model
+models/ner_pipeline/tagger/cfg
+models/ner_pipeline/tagger/model
+models/ner_pipeline/tok2vec/cfg
+models/ner_pipeline/tok2vec/model
+models/ner_pipeline/tokenizer
+models/ner_pipeline/vocab/key2row
+models/ner_pipeline/vocab/lookups.bin
+models/ner_pipeline/vocab/strings.json
+models/ner_pipeline/vocab/vectors
+models/ner_pipeline/vocab/vectors.cfg
+models/sentiment/config.json
+models/sentiment/model.safetensors
+models/sentiment/special_tokens_map.json
+models/sentiment/tokenizer.json
+models/sentiment/tokenizer_config.json
+models/sentiment/vocab.txt
+models/ticket_bert/config.json
+models/ticket_bert/model.safetensors
+models/ticket_bert/special_tokens_map.json
+models/ticket_bert/tokenizer.json
+models/ticket_bert/tokenizer_config.json
+models/ticket_bert/training_args.bin
+models/ticket_bert/vocab.txt
+models/ticket_clf.joblib
+near_dupes.py
+ner_extract.py
+nlp_utils.py
+portfolio/README.md
+portfolio/architecture/01_end_to_end_architecture.png
+portfolio/architecture/02_preprocessing_pipeline.png
+portfolio/architecture/03_classifier_training.png
+portfolio/architecture/04_hybrid_ner.png
+portfolio/architecture/05_dual_engine_deployment.png
+portfolio/classification/11_tfidf_confusion_matrix.png
+portfolio/classification/12_bert_confusion_matrix.png
+portfolio/classification/13_classification_metrics.png
+portfolio/classification/14_classifier_comparison.png
+portfolio/classification/15_leakage_diagnostic.png
+portfolio/eda/06_category_distribution.png
+portfolio/eda/07_category_proportions.png
+portfolio/eda/08_mean_character_length.png
+portfolio/eda/09_duplicate_analysis.png
+portfolio/eda/10_vocabulary_profile.png
+portfolio/graphics-manifest.json
+portfolio/ner/16_baseline_vs_hybrid.png
+portfolio/ner/17_hybrid_precision_recall.png
+portfolio/ner/18_case_sensitivity.png
+portfolio/ner/19_gold_entity_distribution.png
+portfolio/performance/25_api_latency_comparison.png
+portfolio/performance/26_request_latency.png
+portfolio/performance/27_training_time.png
+portfolio/performance/28_docker_image_size.png
+portfolio/transformers/20_bert_training_loss.png
+portfolio/transformers/21_learning_rate_schedule.png
+portfolio/transformers/22_semantic_retrieval.png
+portfolio/transformers/23_sentiment_distribution.png
+portfolio/transformers/24_negative_sentiment_by_category.png
+portfolio/validation/29_performance_thresholds.png
+portfolio/validation/30_final_achievement_dashboard.png
+reports/api-container-batch.json
+reports/api-container-health.json
+reports/api-container-single.json
+reports/api-latency-1.0.json
+reports/api-local-batch.json
+reports/api-local-health.json
+reports/api-local-single.json
+reports/api-v1.1-bert.json
+reports/api-v1.1-tfidf.json
+reports/baseline-training-time.json
+reports/bert-errors.csv
+reports/bert-metrics.json
+reports/bert-training.log
+reports/challenge-comparison.txt
+reports/classifier-errors.csv
+reports/classifier-report.json
+reports/classifier-training.log
+reports/docker-build-1.0.log
+reports/docker-build-1.1.log
+reports/docker-image-size-1.0.txt
+reports/docker-image-size-1.1.txt
+reports/docker-images-before-challenge.txt
+reports/docker-runtime-1.0.log
+reports/docker-runtime-1.1.log
+reports/docker-stats-1.0.txt
+reports/docker-stats-1.1.txt
+reports/dual-engine-benchmark.json
+reports/eda.json
+reports/eda.log
+reports/final-bert-response.json
+reports/grid-search.csv
+reports/near_dupes.json
+reports/near_dupes.log
+reports/ner-evaluation.log
+reports/ner-metrics.json
+reports/semantic-search-metrics.json
+reports/semantic-search.log
+reports/sentiment-metrics.json
+reports/sentiment-scored.csv
+reports/sentiment.log
+reports/similarity.log
+requirements-api.txt
+requirements-portfolio.txt
+requirements.txt
+scripts/generate_portfolio.py
+semantic_search.py
+sentiment.py
+similarity.py
+test_nlp_utils.py
+train_classifier.py
+uvicorn.log
+validate_lab.sh
+
+========== CHECK UNEXPECTED LARGE FILES ==========
+LARGE: models/sentiment/model.safetensors (255.43 MiB)
+PASS: Large-file inventory reviewed
+
+========== SCAN FOR POTENTIAL CREDENTIALS ==========
+PASS: No matching credential patterns detected
+
+========== VERIFY GIT AUTHOR ==========
+Tariq Hussain
+
+========== REVIEW PROJECT SIZE ==========
+3.4M	data
+315M	models
+2.1M	portfolio
+256K	reports
+260K	evidence
+24K	docs
+
+========== PRE-COMMIT REVIEW PASSED ==========

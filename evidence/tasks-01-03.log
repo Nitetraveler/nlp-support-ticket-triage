@@ -1,0 +1,14 @@
+========== TASK 1: TEXT PREPROCESSING ==========
+All preprocessing tests passed.
+
+========== TOKENIZATION AND NORMALIZATION ==========
+NLTK : ['I', 'ca', "n't", 'pay', '$', '49.99', 'for', 'ORD-482913', '.']
+spaCy: ['I', 'ca', "n't", 'pay', '$', '49.99', 'for', 'ORD-482913', '.']
+Porter stem: ['crash', 'deliv', 'bill', 'studi', 'run', 'charg']
+WordNet noun: ['crash', 'delivered', 'billing', 'study', 'running', 'charged']
+WordNet verb: ['crash', 'deliver', 'bill', 'study', 'run', 'charge']
+spaCy context: [('The', 'the'), ('courier', 'courier'), ('delivered', 'deliver'), ('two', 'two'), ('packages', 'package'), ('while', 'while'), ('the', 'the'), ('app', 'app'), ('crashes', 'crash')]
+['urgent', 'order', 'orderidtoken', 'not', 'arrive']
+Traceback (most recent call last):
+  File "<stdin>", line 28, in <module>
+AssertionError

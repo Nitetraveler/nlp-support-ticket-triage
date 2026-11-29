@@ -1,0 +1,10 @@
+PASS  Task 1: preprocessing module passes unit tests
+PASS  Task 2: corpus and gold entities generated
+PASS  Task 3: TF-IDF similarity search works
+PASS  Task 4: classifier saved, macro-F1 >= 0.85
+PASS  Task 5: hybrid NER pipeline saved and correct
+PASS  Task 6: offline sentiment + embeddings exist
+PASS  Task 7: containerized API healthy and valid
+----------------------------------------
+Passed: 7  Failed: 0
+Official validator exit code: 0

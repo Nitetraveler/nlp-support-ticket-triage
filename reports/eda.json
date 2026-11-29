@@ -1,0 +1,237 @@
+{
+  "rows": 2000,
+  "class_counts": {
+    "technical": 693,
+    "billing": 605,
+    "shipping": 444,
+    "account": 258
+  },
+  "duplicates": 105,
+  "conflicting_texts": 6,
+  "vocabulary_size": 313,
+  "hapax": 122,
+  "unigrams": {
+    "account": [
+      [
+        "account",
+        192
+      ],
+      [
+        "email",
+        101
+      ],
+      [
+        "emailtoken",
+        97
+      ],
+      [
+        "please",
+        82
+      ],
+      [
+        "thank",
+        59
+      ],
+      [
+        "not",
+        57
+      ],
+      [
+        "address",
+        53
+      ],
+      [
+        "log",
+        52
+      ]
+    ],
+    "billing": [
+      [
+        "moneytoken",
+        470
+      ],
+      [
+        "invoice",
+        283
+      ],
+      [
+        "orderidtoken",
+        197
+      ],
+      [
+        "order",
+        194
+      ],
+      [
+        "bill",
+        194
+      ],
+      [
+        "subscription",
+        184
+      ],
+      [
+        "please",
+        158
+      ],
+      [
+        "thank",
+        151
+      ]
+    ],
+    "shipping": [
+      [
+        "orderidtoken",
+        339
+      ],
+      [
+        "order",
+        330
+      ],
+      [
+        "deliver",
+        180
+      ],
+      [
+        "not",
+        166
+      ],
+      [
+        "arrive",
+        159
+      ],
+      [
+        "thank",
+        113
+      ],
+      [
+        "parcel",
+        97
+      ],
+      [
+        "courier",
+        96
+      ]
+    ],
+    "technical": [
+      [
+        "errorcodetoken",
+        263
+      ],
+      [
+        "show",
+        262
+      ],
+      [
+        "error",
+        262
+      ],
+      [
+        "update",
+        238
+      ],
+      [
+        "not",
+        219
+      ],
+      [
+        "app",
+        204
+      ],
+      [
+        "time",
+        204
+      ],
+      [
+        "thank",
+        173
+      ]
+    ]
+  },
+  "bigrams": [
+    [
+      [
+        "order",
+        "orderidtoken"
+      ],
+      534
+    ],
+    [
+      [
+        "show",
+        "error"
+      ],
+      380
+    ],
+    [
+      [
+        "good",
+        "morning"
+      ],
+      336
+    ],
+    [
+      [
+        "hi",
+        "team"
+      ],
+      311
+    ],
+    [
+      [
+        "thank",
+        "great"
+      ],
+      254
+    ],
+    [
+      [
+        "service",
+        "ever"
+      ],
+      249
+    ],
+    [
+      [
+        "soon",
+        "possible"
+      ],
+      246
+    ],
+    [
+      [
+        "worst",
+        "service"
+      ],
+      244
+    ],
+    [
+      [
+        "help",
+        "soon"
+      ],
+      243
+    ],
+    [
+      [
+        "thank",
+        "advance"
+      ],
+      242
+    ]
+  ],
+  "mean_lengths": {
+    "n_chars": {
+      "account": 97.9,
+      "billing": 109.3,
+      "shipping": 99.6,
+      "technical": 100.0
+    },
+    "n_tokens": {
+      "account": 9.1,
+      "billing": 10.7,
+      "shipping": 10.4,
+      "technical": 11.2
+    }
+  }
+}

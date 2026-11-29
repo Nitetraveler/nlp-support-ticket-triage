@@ -1,0 +1,14 @@
+========== REVERIFY ORIGINAL UNIT TESTS ==========
+All preprocessing tests passed.
+
+========== VERIFY CORRECT TOKEN OUTPUT ==========
+Actual:   ['urgent', 'order', 'orderidtoken', 'not', 'arrive']
+Expected: ['urgent', 'order', 'orderidtoken', 'not', 'arrive']
+PASS: Order keyword preserved
+PASS: Order identifier normalized
+PASS: Negation preserved
+PASS: Task 1
+
+========== DOCUMENT LAB EXAMPLE DISCREPANCY ==========
+
+========== TASK 1 ALL CHECKS PASSED ==========

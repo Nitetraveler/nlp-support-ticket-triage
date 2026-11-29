@@ -1,0 +1,19 @@
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     172.17.0.1:56966 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56976 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56984 - "POST /analyze HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56990 - "POST /analyze/batch HTTP/1.1" 200 OK
+INFO:     172.17.0.1:57006 - "POST /analyze HTTP/1.1" 422 Unprocessable Entity
+INFO:     172.17.0.1:57018 - "POST /analyze HTTP/1.1" 200 OK
+INFO:     172.17.0.1:57032 - "POST /analyze HTTP/1.1" 200 OK
+INFO:     172.17.0.1:57040 - "POST /analyze HTTP/1.1" 200 OK
+INFO:     172.17.0.1:57056 - "POST /analyze HTTP/1.1" 200 OK
+INFO:     172.17.0.1:57062 - "POST /analyze HTTP/1.1" 200 OK
+INFO:     172.17.0.1:57072 - "POST /analyze HTTP/1.1" 200 OK
+INFO:     172.17.0.1:57086 - "POST /analyze HTTP/1.1" 200 OK
+INFO:     172.17.0.1:57090 - "POST /analyze HTTP/1.1" 200 OK
+INFO:     172.17.0.1:57106 - "POST /analyze HTTP/1.1" 200 OK
+INFO:     172.17.0.1:57110 - "POST /analyze HTTP/1.1" 200 OK

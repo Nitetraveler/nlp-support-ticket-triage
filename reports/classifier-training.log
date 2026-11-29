@@ -1,0 +1,67 @@
+========== DATA LEAKAGE DIAGNOSTIC ==========
+Leaked test rows: 27 of 400 (6.8%)
+Rows: 2000 -> 1895 after removing exact duplicates
+Train: 1516 Test: 379
+PASS: No exact-text leakage after deduplication
+
+5-fold CV macro-F1 on the training set:
+  MultinomialNB        0.970 +/- 0.009
+  LogisticRegression   0.970 +/- 0.009
+  LinearSVC            0.970 +/- 0.009
+
+========== HYPERPARAMETER GRID SEARCH ==========
+Fitting 5 folds for each of 12 candidates, totalling 60 fits
+
+Best params: {'clf__C': 0.5, 'clf__class_weight': None, 'tfidf__ngram_range': (1, 1)}
+Best CV macro-F1: 0.970
+
+Test-set classification report:
+              precision    recall  f1-score   support
+
+     account      0.956     0.956     0.956        45
+     billing      0.983     0.975     0.979       121
+    shipping      0.977     0.988     0.983        86
+   technical      0.984     0.984     0.984       127
+
+    accuracy                          0.979       379
+   macro avg      0.975     0.976     0.975       379
+weighted avg      0.979     0.979     0.979       379
+
+Confusion matrix:
+           account  billing  shipping  technical
+account         43        0         1          1
+billing          2      118         0          1
+shipping         0        1        85          0
+technical        0        1         1        125
+
+Top 6 features per class:
+  account    account, email, com, example, codes, two
+  billing    invoice, of, subscription, 99, fix, charged
+  shipping   delivered, ord, order, arrived, has, express
+  technical  app, update, error, code, showing, after
+
+Misclassified test tickets: 8
+  [technical -> billing] The apyment for order ORD-254532 failed but $266.49 was still taken from my bank account. 
+  [account -> technical] Hi team, I cannot connect my PowerDock to the wifi network, it times out after a few secon
+  [billing -> technical] Sync between the mobile app and my PowerDock stopped working on November 22. Please help a
+  [shipping -> billing] URGENT: My credit card was billed $103.00 but my subscription plan should be cheaper. Why 
+  [billing -> account] Please delete my account and all personal data linked to farid84@example.com.
+
+========== CLASS WEIGHT EXPERIMENT ==========
+class_weight=None       account recall=0.9556
+class_weight=balanced   account recall=0.9556
+
+Saved models/ticket_clf.joblib
+Saved models/metrics.json
+{
+  "accuracy": 0.9789,
+  "macro_f1": 0.9754,
+  "best_params": {
+    "clf__C": "0.5",
+    "clf__class_weight": "None",
+    "tfidf__ngram_range": "(1, 1)"
+  },
+  "n_train": 1516,
+  "n_test": 379
+}
+PASS: Required macro-F1 threshold

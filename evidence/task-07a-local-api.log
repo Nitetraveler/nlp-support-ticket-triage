@@ -1,0 +1,172 @@
+========== VERIFY TASK 6 SENTIMENT METRICS ==========
+{
+  "n_tickets": 300,
+  "duration_seconds": 10.86310586500008,
+  "tickets_per_second": 27.61641134020172,
+  "sentiment_counts": {
+    "NEGATIVE": 252,
+    "POSITIVE": 48
+  },
+  "negative_share_by_category": {
+    "account": 0.8928571428571429,
+    "billing": 0.8152173913043478,
+    "shipping": 0.8378378378378378,
+    "technical": 0.8490566037735849
+  },
+  "samples": [
+    {
+      "text": "Thank you, the replacement FitBand 5 works perfectly.",
+      "label": "POSITIVE",
+      "score": 0.9998557567596436
+    },
+    {
+      "text": "This is very frustrating! My order ORD-583920 still has not arrived.",
+      "label": "NEGATIVE",
+      "score": 0.9997491240501404
+    },
+    {
+      "text": "The package for order ORD-120934 was delivered to the wrong address.",
+      "label": "NEGATIVE",
+      "score": 0.9996875524520874
+    },
+    {
+      "text": "I am not unhappy with how quickly you fixed my invoice.",
+      "label": "POSITIVE",
+      "score": 0.9796144366264343
+    },
+    {
+      "text": "Great, the app crashed again. Just what I needed.",
+      "label": "NEGATIVE",
+      "score": 0.7633047103881836
+    },
+    {
+      "text": "How do I change the email address on my account?",
+      "label": "NEGATIVE",
+      "score": 0.9992120265960693
+    }
+  ]
+}
+
+========== TASK 7: FASTAPI IMPLEMENTATION ==========
+
+========== VERIFY PRIORITY AND ENTITY RULES ==========
+PASS: URGENT: please help -> high
+PASS: Please respond ASAP -> high
+PASS: Fix this immediately -> high
+PASS: Complaint -> high
+PASS: Complaint -> medium
+PASS: Complaint -> medium
+PASS: Thank you -> low
+PASS: This is nonurgent -> low
+PASS: Entity deduplication
+PASS: Entity character offsets
+PASS: All priority rules
+
+========== START LOCAL OFFLINE API ==========
+
+========== LOCAL HEALTH ENDPOINT ==========
+{
+  "status": "ok",
+  "classes": [
+    "account",
+    "billing",
+    "shipping",
+    "technical"
+  ],
+  "ner_pipes": [
+    "tok2vec",
+    "tagger",
+    "parser",
+    "attribute_ruler",
+    "lemmatizer",
+    "entity_ruler",
+    "ner"
+  ]
+}
+
+========== LOCAL SINGLE TICKET ==========
+{
+  "category": "billing",
+  "confidence": 0.835,
+  "entities": [
+    {
+      "label": "MONEY",
+      "text": "49.99",
+      "start": 24,
+      "end": 29
+    },
+    {
+      "label": "ORDER_ID",
+      "text": "ORD-482913",
+      "start": 46,
+      "end": 56
+    },
+    {
+      "label": "DATE",
+      "text": "March 3",
+      "start": 60,
+      "end": 67
+    }
+  ],
+  "sentiment": {
+    "label": "NEGATIVE",
+    "score": 0.999
+  },
+  "priority": "high"
+}
+
+========== LOCAL BATCH ENDPOINT ==========
+{
+  "results": [
+    {
+      "category": "shipping",
+      "confidence": 0.857,
+      "entities": [],
+      "sentiment": {
+        "label": "NEGATIVE",
+        "score": 0.998
+      },
+      "priority": "high"
+    },
+    {
+      "category": "account",
+      "confidence": 0.717,
+      "entities": [],
+      "sentiment": {
+        "label": "NEGATIVE",
+        "score": 1.0
+      },
+      "priority": "high"
+    },
+    {
+      "category": "technical",
+      "confidence": 0.889,
+      "entities": [
+        {
+          "label": "DEVICE",
+          "text": "PowerDock",
+          "start": 4,
+          "end": 13
+        }
+      ],
+      "sentiment": {
+        "label": "NEGATIVE",
+        "score": 1.0
+      },
+      "priority": "high"
+    }
+  ]
+}
+
+========== INVALID INPUT VALIDATION ==========
+PASS: Short text rejected with HTTP 422
+
+========== VERIFY LOCAL API RESPONSES ==========
+PASS: Health endpoint
+PASS: Single ticket analysis
+PASS: Batch ticket analysis
+PASS: Entity extraction
+PASS: Sentiment analysis
+
+========== STOP LOCAL SERVER ==========
+========== LOCAL API ALL CHECKS PASSED ==========

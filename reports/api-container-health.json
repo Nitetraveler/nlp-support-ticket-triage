@@ -1,0 +1,1 @@
+{"status":"ok","classes":["account","billing","shipping","technical"],"ner_pipes":["tok2vec","tagger","parser","attribute_ruler","lemmatizer","entity_ruler","ner"]}

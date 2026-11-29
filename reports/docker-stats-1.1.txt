@@ -1,0 +1,2 @@
+CONTAINER ID   NAME         CPU %     MEM USAGE / LIMIT   MEM %     NET I/O           BLOCK I/O    PIDS
+44dee4bcc6bf   ticket-api   0.17%     721.9MiB / 3GiB     23.50%    6.66kB / 4.55kB   252MB / 0B   7

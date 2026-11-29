@@ -1,0 +1,124 @@
+========== BENCHMARK BOTH CLASSIFIER ENGINES ==========
+
+Engine: tfidf
+Request 01: 78.37 ms
+Request 02: 79.68 ms
+Request 03: 81.45 ms
+Request 04: 80.56 ms
+Request 05: 79.98 ms
+Request 06: 81.15 ms
+Request 07: 84.50 ms
+Request 08: 81.72 ms
+Request 09: 82.62 ms
+Request 10: 83.11 ms
+
+Engine: bert
+Request 01: 89.14 ms
+Request 02: 90.24 ms
+Request 03: 88.72 ms
+Request 04: 88.74 ms
+Request 05: 88.09 ms
+Request 06: 109.17 ms
+Request 07: 114.92 ms
+Request 08: 90.05 ms
+Request 09: 89.57 ms
+Request 10: 90.08 ms
+
+========== BENCHMARK SUMMARY ==========
+{
+  "tfidf": {
+    "requests": 10,
+    "successful": 10,
+    "mean_ms": 81.31532179991154,
+    "median_ms": 81.30033799989178,
+    "p95_ms": 83.87403124984303,
+    "min_ms": 78.37439200011431,
+    "max_ms": 84.49984399976529,
+    "samples_ms": [
+      78.37439200011431,
+      79.68027100014297,
+      81.44816499998342,
+      80.56313999986742,
+      79.98418399984075,
+      81.15251099980014,
+      84.49984399976529,
+      81.72106799975154,
+      82.62049399991156,
+      83.10914899993804
+    ]
+  },
+  "bert": {
+    "requests": 10,
+    "successful": 10,
+    "mean_ms": 93.87290099994061,
+    "median_ms": 89.81266749992756,
+    "p95_ms": 112.33098285008509,
+    "min_ms": 88.088555000013,
+    "max_ms": 114.92013299994142,
+    "samples_ms": [
+      89.14451800001189,
+      90.24063299966656,
+      88.72000799965463,
+      88.74426400006996,
+      88.088555000013,
+      109.1664660002607,
+      114.92013299994142,
+      90.05112099976031,
+      89.5742140000948,
+      90.07909799993286
+    ]
+  }
+}
+PASS: 20/20 measured requests
+
+========== GENERATE CHALLENGE TRADE-OFF ANALYSIS ==========
+
+[Challenge Extension - Transformer comparison]
+
+TF-IDF + Logistic Regression:
+Accuracy: 0.9789
+Macro-F1: 0.9754
+Saved classifier: 30.60 KiB
+Mean API latency: 81.32 ms
+P95 API latency: 83.87 ms
+
+BERT-mini:
+Accuracy: 0.9789
+Macro-F1: 0.9754
+Training time: 96.30 seconds
+Saved model: 43.53 MiB
+Mean API latency: 93.87 ms
+P95 API latency: 112.33 ms
+
+Docker image comparison:
+Version 1.0: 2.929 GB
+Version 1.1: 3.103 GB
+Image size increase: 174.72 MB
+
+Both classifiers achieved identical held-out macro-F1
+and confusion matrices. The synthetic corpus contains
+repeated templates and apparent injected label noise.
+
+BERT required 96 seconds of CPU fine-tuning.
+The original TF-IDF training wall-clock time was not
+explicitly recorded, so no fabricated timing is reported.
+
+Recommendation:
+Retain TF-IDF as the default production classifier.
+It achieves equivalent measured classification performance
+with a substantially smaller classifier artifact and
+simpler training requirements. Keep BERT as an optional
+engine for future evaluation on diverse real-world tickets.
+
+The API latency benchmark includes shared sentiment and
+NER processing, not just classification. It uses ten
+measured requests per engine after three warm-up requests.
+
+PASS: Written challenge trade-off analysis
+
+========== FINAL CHALLENGE VALIDATION ==========
+PASS: Baseline classifier threshold
+PASS: BERT challenge threshold
+uid=1000(appuser) gid=1000(appuser) groups=1000(appuser)
+
+========== CHALLENGE ALL CHECKS PASSED ==========

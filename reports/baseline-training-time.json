@@ -1,0 +1,8 @@
+{
+  "training_seconds": 0.07255482700020366,
+  "accuracy": 0.978891820580475,
+  "macro_f1": 0.9754298989075649,
+  "n_train": 1516,
+  "n_test": 379,
+  "scope": "Final TF-IDF pipeline refit; excludes cross-validation and grid search"
+}

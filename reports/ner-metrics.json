@@ -1,0 +1,144 @@
+{
+  "baseline": {
+    "ORDER_ID": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "gold": 546,
+      "tp": 0,
+      "fp": 0,
+      "fn": 546
+    },
+    "ERROR_CODE": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "gold": 267,
+      "tp": 0,
+      "fp": 0,
+      "fn": 267
+    },
+    "EMAIL": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "gold": 98,
+      "tp": 0,
+      "fp": 0,
+      "fn": 98
+    },
+    "DEVICE": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "gold": 881,
+      "tp": 0,
+      "fp": 0,
+      "fn": 881
+    },
+    "MONEY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 566,
+      "tp": 566,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "hybrid": {
+    "ORDER_ID": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 546,
+      "tp": 546,
+      "fp": 0,
+      "fn": 0
+    },
+    "ERROR_CODE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 267,
+      "tp": 267,
+      "fp": 0,
+      "fn": 0
+    },
+    "EMAIL": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 98,
+      "tp": 98,
+      "fp": 0,
+      "fn": 0
+    },
+    "DEVICE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 881,
+      "tp": 881,
+      "fp": 0,
+      "fn": 0
+    },
+    "MONEY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 566,
+      "tp": 566,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "case_sensitive": {
+    "ORDER_ID": {
+      "precision": 1.0,
+      "recall": 0.8681318681318682,
+      "f1": 0.9294117647058824,
+      "gold": 546,
+      "tp": 474,
+      "fp": 0,
+      "fn": 72
+    },
+    "ERROR_CODE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 267,
+      "tp": 267,
+      "fp": 0,
+      "fn": 0
+    },
+    "EMAIL": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 98,
+      "tp": 98,
+      "fp": 0,
+      "fn": 0
+    },
+    "DEVICE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 881,
+      "tp": 881,
+      "fp": 0,
+      "fn": 0
+    },
+    "MONEY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "gold": 566,
+      "tp": 566,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "money_errors": []
+}

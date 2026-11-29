@@ -1,0 +1,177 @@
+========== PRESERVE BASELINE APPLICATION ==========
+
+========== IMPLEMENT DUAL CLASSIFIER ENGINE ==========
+PASS: Default TF-IDF engine preserved
+PASS: Optional BERT engine implemented
+PASS: API version updated to 1.1.0
+
+========== LOCAL DUAL-ENGINE VALIDATION ==========
+PASS: tfidf account    confidence=0.717
+PASS: tfidf billing    confidence=0.93
+PASS: tfidf shipping   confidence=0.857
+PASS: tfidf technical  confidence=0.889
+PASS: bert  account    confidence=0.723
+PASS: bert  billing    confidence=0.78
+PASS: bert  shipping   confidence=0.578
+PASS: bert  technical  confidence=0.876
+PASS: Both engines classify all four categories
+
+========== CHECK DISK SPACE BEFORE BUILD ==========
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   29G   20G  8.4G  71% /
+PASS: More than 3 GiB available
+
+========== BUILD CHALLENGE IMAGE 1.1 ==========
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.13kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.10-slim-bookworm
+#2 DONE 0.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 151B done
+#3 DONE 0.0s
+
+#4 [1/7] FROM docker.io/library/python:3.10-slim-bookworm@sha256:5be5aaecb962a41567bc8041f1e9e3432cb085b037fe057f9a562630b2e4b370
+#4 resolve docker.io/library/python:3.10-slim-bookworm@sha256:5be5aaecb962a41567bc8041f1e9e3432cb085b037fe057f9a562630b2e4b370 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 45.66MB 0.5s done
+#5 DONE 0.5s
+
+#6 [2/7] WORKDIR /app
+#6 CACHED
+
+#7 [3/7] COPY requirements-api.txt .
+#7 CACHED
+
+#8 [4/7] RUN python -m pip install --upgrade pip==24.3.1  && python -m pip install --index-url https://pypi.org/simple     filelock typing-extensions sympy==1.13.1 networkx jinja2 fsspec  && python -m pip install --no-deps torch==2.2.2+cpu     --index-url https://download.pytorch.org/whl/cpu  && python -m pip install --index-url https://pypi.org/simple     -r requirements-api.txt  && python -m pip check
+#8 CACHED
+
+#9 [5/7] COPY app.py .
+#9 DONE 0.2s
+
+#10 [6/7] COPY models/ models/
+#10 DONE 4.3s
+
+#11 [7/7] RUN useradd --create-home appuser  && chown -R appuser /app
+#11 DONE 3.5s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 28.0s done
+#12 exporting manifest sha256:826d882088efbef4d36079202af9e7e445073d81066bbc19ffd2f3e841dc320d 0.0s done
+#12 exporting config sha256:dd26f061cfdd0a1e71657efb60dd769023e587250a57e8d5bd79d2828188dec8 done
+#12 exporting attestation manifest sha256:cb19555715baff4a0bfc55a4fec60968829a65d0c4d9abfd833637c6ddd36ad4 0.0s done
+#12 exporting manifest list sha256:9696766239299793d5c59e6c5fa5ce393a91530df137f642b477cfb58e83502d 0.0s done
+#12 naming to docker.io/library/ticket-nlp-api:1.1 done
+#12 unpacking to docker.io/library/ticket-nlp-api:1.1
+#12 unpacking to docker.io/library/ticket-nlp-api:1.1 7.4s done
+#12 DONE 35.5s
+
+========== VERIFY BOTH IMAGE VERSIONS ==========
+IMAGE                ID             DISK USAGE   CONTENT SIZE   EXTRA
+ticket-nlp-api:1.0   154d2ed8f1a0       2.93GB          916MB   U    
+ticket-nlp-api:1.1   969676623929        3.1GB          999MB        
+
+========== PRESERVE BASELINE CONTAINER ==========
+
+========== DEPLOY CHALLENGE CONTAINER ==========
+44dee4bcc6bfc1c63881100e6ebc459663c38751a0a9127874bd64e646c2e50b
+PASS: Challenge API ready
+{
+  "status": "ok",
+  "classes": [
+    "account",
+    "billing",
+    "shipping",
+    "technical"
+  ],
+  "ner_pipes": [
+    "tok2vec",
+    "tagger",
+    "parser",
+    "attribute_ruler",
+    "lemmatizer",
+    "entity_ruler",
+    "ner"
+  ]
+}
+
+========== DEFAULT ENGINE REQUEST ==========
+{
+  "category": "shipping",
+  "confidence": 0.852,
+  "entities": [
+    {
+      "label": "ORDER_ID",
+      "text": "ORD-777123",
+      "start": 17,
+      "end": 27
+    },
+    {
+      "label": "DATE",
+      "text": "May 2",
+      "start": 72,
+      "end": 77
+    }
+  ],
+  "sentiment": {
+    "label": "NEGATIVE",
+    "score": 1.0
+  },
+  "priority": "high"
+}
+
+========== BERT ENGINE REQUEST ==========
+{
+  "category": "shipping",
+  "confidence": 0.86,
+  "entities": [
+    {
+      "label": "ORDER_ID",
+      "text": "ORD-777123",
+      "start": 17,
+      "end": 27
+    },
+    {
+      "label": "DATE",
+      "text": "May 2",
+      "start": 72,
+      "end": 77
+    }
+  ],
+  "sentiment": {
+    "label": "NEGATIVE",
+    "score": 1.0
+  },
+  "priority": "high"
+}
+
+========== VERIFY BOTH ENGINES ==========
+PASS: tfidf classification, NER and priority
+PASS: bert classification, NER and priority
+
+========== VERIFY INVALID ENGINE ==========
+PASS: Invalid engine rejected
+
+========== VERIFY EMPTY BATCH ==========
+PASS: Empty batch rejected
+
+========== CHALLENGE CONTAINER RESOURCES ==========
+CONTAINER ID   NAME         CPU %     MEM USAGE / LIMIT   MEM %     NET I/O           BLOCK I/O    PIDS
+44dee4bcc6bf   ticket-api   0.17%     721.9MiB / 3GiB     23.50%    6.66kB / 4.55kB   252MB / 0B   7
+CONTAINER ID   IMAGE                COMMAND                  CREATED          STATUS                     PORTS                      NAMES
+44dee4bcc6bf   ticket-nlp-api:1.1   "uvicorn app:app --h…"   15 seconds ago   Up 13 seconds              127.0.0.1:8080->8000/tcp   ticket-api
+daeb684abf03   ticket-nlp-api:1.0   "uvicorn app:app --h…"   5 minutes ago    Exited (0) 4 minutes ago                              ticket-api-v1-baseline
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       1.7Gi       186Mi        15Mi       2.1Gi       2.0Gi
+Swap:          4.0Gi       578Mi       3.4Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   29G   22G  6.5G  77% /
+
+========== DUAL-ENGINE DEPLOYMENT PASSED ==========

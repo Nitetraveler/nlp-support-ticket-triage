@@ -1,0 +1,170 @@
+========== TASK 2: GENERATE ORIGINAL CORPUS ==========
+Wrote 2000 tickets to data/tickets.csv and data/entities.jsonl
+Label counts: {'technical': 693, 'shipping': 444, 'billing': 605, 'account': 258}
+
+========== EXPLORATORY CORPUS ANALYSIS ==========
+Shape: (2000, 3)
+
+Class distribution:
+category
+technical    693
+billing      605
+shipping     444
+account      258
+
+Mean length per class:
+           n_chars  n_tokens
+category                    
+account       97.9       9.1
+billing      109.3      10.7
+shipping      99.6      10.4
+technical    100.0      11.2
+
+Exact duplicate texts: 105
+Distinct texts with conflicting labels: 6
+
+Top 8 unigrams per class:
+  account    account, email, emailtoken, please, thank, not, address, log
+  billing    moneytoken, invoice, orderidtoken, order, bill, subscription, please, thank
+  shipping   orderidtoken, order, deliver, not, arrive, thank, parcel, courier
+  technical  errorcodetoken, show, error, update, not, app, time, thank
+
+Top 10 bigrams overall:
+  order orderidtoken: 534
+  show error: 380
+  good morning: 336
+  hi team: 311
+  thank great: 254
+  service ever: 249
+  soon possible: 246
+  worst service: 244
+  help soon: 243
+  thank advance: 242
+
+Vocabulary size: 313 | hapax legomena: 122
+Sample hapax: ['tiwce', 'crahses', 'eamil', 'aguust', 'wort', 'thakns', 'faield', 'invocie', 'ogod', 'authenticatoin']
+
+========== VERIFY CORPUS ==========
+  2001 data/tickets.csv
+  2000 data/entities.jsonl
+  4001 total
+PASS: 2000 tickets
+PASS: 2000 entity annotations
+PASS: Four categories
+PASS: Ticket and annotation alignment
+PASS: Task 2
+
+========== TASK 3: BOW AND TF-IDF ==========
+Documents after de-duplication: 1895
+BoW matrix   : (1895, 304), density=0.0344
+TF-IDF matrix: (1895, 831), density=0.0237
+
+IDF weights:
+  order           2.265
+  not             2.814
+  crash           4.204
+  password        4.992
+  wrong address   4.026
+  orderidtoken    2.243
+
+Query: package delivered to the wrong address
+  0.799 [shipping] The package for order ORD-239960 was delivered to the wrong address.
+  0.799 [shipping] the package for order ord-836578 was delivered to the wrong address.
+  0.799 [shipping] The package for order ORD-925779 was delivered to the wrong address.
+
+Query: app keeps crashing after the update
+  0.248 [technical] The PowerDock app crashes every time I open the settings screen.
+  0.248 [technical] The AeroBuds app crashes every time I open the settings screen.
+  0.245 [technical] the fitband 5 app crashes every itme i open the settings screen. regards.
+
+Query: I am still waiting for my purchase to show up at my door
+  0.244 [billing] The payemnt for order ORD-908713 failed but $332.49 was still taken from my bank
+  0.225 [billing] The payment for order ORD-921414 failed but $361.99 was still taken from my bank
+  0.225 [billing] The payment for order ORD-579404 failed but $356.00 was still taken from my bank
+
+========== NEAR-DUPLICATE DETECTION ==========
+Documents after de-duplication: 1895
+BoW matrix   : (1895, 304), density=0.0344
+TF-IDF matrix: (1895, 831), density=0.0237
+
+IDF weights:
+  order           2.265
+  not             2.814
+  crash           4.204
+  password        4.992
+  wrong address   4.026
+  orderidtoken    2.243
+
+Query: package delivered to the wrong address
+  0.799 [shipping] The package for order ORD-239960 was delivered to the wrong address.
+  0.799 [shipping] the package for order ord-836578 was delivered to the wrong address.
+  0.799 [shipping] The package for order ORD-925779 was delivered to the wrong address.
+
+Query: app keeps crashing after the update
+  0.248 [technical] The PowerDock app crashes every time I open the settings screen.
+  0.248 [technical] The AeroBuds app crashes every time I open the settings screen.
+  0.245 [technical] the fitband 5 app crashes every itme i open the settings screen. regards.
+
+Query: I am still waiting for my purchase to show up at my door
+  0.244 [billing] The payemnt for order ORD-908713 failed but $332.49 was still taken from my bank
+  0.225 [billing] The payment for order ORD-921414 failed but $361.99 was still taken from my bank
+  0.225 [billing] The payment for order ORD-579404 failed but $356.00 was still taken from my bank
+Near-duplicate pairs (cos >= 0.9): 2180
+  0.929 [shipping] URGENT: My credit card was billed $103.00 but my subscription plan sho
+        [billing] URGENT: My credit card was billed $78.99 but my subscription plan shou
+  0.930 [shipping] URGENT: My credit card was billed $103.00 but my subscription plan sho
+        [billing] My credit card was billed $315.49 but my subscription plan should be c
+  0.930 [shipping] URGENT: My credit card was billed $103.00 but my subscription plan sho
+        [billing] my credit card was billed $31.49 but my subscription plan should be ch
+Conflicting near-duplicate pairs: 126
+
+========== VERIFY SIMILARITY SEARCH ==========
+Documents after de-duplication: 1895
+BoW matrix   : (1895, 304), density=0.0344
+TF-IDF matrix: (1895, 831), density=0.0237
+
+IDF weights:
+  order           2.265
+  not             2.814
+  crash           4.204
+  password        4.992
+  wrong address   4.026
+  orderidtoken    2.243
+
+Query: package delivered to the wrong address
+  0.799 [shipping] The package for order ORD-239960 was delivered to the wrong address.
+  0.799 [shipping] the package for order ord-836578 was delivered to the wrong address.
+  0.799 [shipping] The package for order ORD-925779 was delivered to the wrong address.
+
+Query: app keeps crashing after the update
+  0.248 [technical] The PowerDock app crashes every time I open the settings screen.
+  0.248 [technical] The AeroBuds app crashes every time I open the settings screen.
+  0.245 [technical] the fitband 5 app crashes every itme i open the settings screen. regards.
+
+Query: I am still waiting for my purchase to show up at my door
+  0.244 [billing] The payemnt for order ORD-908713 failed but $332.49 was still taken from my bank
+  0.225 [billing] The payment for order ORD-921414 failed but $361.99 was still taken from my bank
+  0.225 [billing] The payment for order ORD-579404 failed but $356.00 was still taken from my bank
+0.691 [shipping] Order ORD-287739 arrived damaged and the FitBand 5 box was crushed. Thnak you, y
+0.667 [shipping] URGENT: Order ORD-805958 arrived damaged and the PowerDock box was crushed.
+0.667 [shipping] URGENT: Order ORD-977705 arrived damaged and the PowerDock box was crushed.
+PASS: Bag-of-Words matrix
+PASS: TF-IDF matrix
+PASS: Duplicate removal
+PASS: Shipping similarity search
+PASS: Task 3
+
+========== VERIFY REQUIRED DELIVERABLES ==========
+PASS: nlp_utils.py
+PASS: test_nlp_utils.py
+PASS: generate_tickets.py
+PASS: eda.py
+PASS: similarity.py
+PASS: near_dupes.py
+PASS: data/tickets.csv
+PASS: data/entities.jsonl
+PASS: answers.txt
+PASS: reports/eda.json
+PASS: reports/near_dupes.json
+
+========== TASKS 1, 2 AND 3 ALL PASSED ==========

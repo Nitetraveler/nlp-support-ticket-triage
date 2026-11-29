@@ -1,0 +1,48 @@
+Built-in labels: ('CARDINAL', 'DATE', 'EVENT', 'FAC', 'GPE', 'LANGUAGE', 'LAW', 'LOC', 'MONEY', 'NORP', 'ORDINAL', 'ORG', 'PERCENT', 'PERSON', 'PRODUCT', 'QUANTITY', 'TIME', 'WORK_OF_ART')
+
+Baseline sample:
+  GPE        ORD-583920
+  ORG        HomeCam Pro
+  MONEY      59.99
+  DATE       March 3
+
+Baseline: en_core_web_sm only
+  label            P      R     F1   gold
+  ORDER_ID     0.000  0.000  0.000    546
+  ERROR_CODE   0.000  0.000  0.000    267
+  EMAIL        0.000  0.000  0.000     98
+  DEVICE       0.000  0.000  0.000    881
+  MONEY        1.000  1.000  1.000    566
+
+Hybrid: EntityRuler + en_core_web_sm
+  label            P      R     F1   gold
+  ORDER_ID     1.000  1.000  1.000    546
+  ERROR_CODE   1.000  1.000  1.000    267
+  EMAIL        1.000  1.000  1.000     98
+  DEVICE       1.000  1.000  1.000    881
+  MONEY        1.000  1.000  1.000    566
+
+Sample extractions:
+   [('ORDER_ID', 'ORD-583920'), ('DEVICE', 'HomeCam Pro')]
+   [('DATE', 'march 3'), ('DEVICE', 'smarthub x2'), ('ERROR_CODE', 'e-503')]
+   [('EMAIL', 'grace12@example.com')]
+
+Saved hybrid pipeline: ['tok2vec', 'tagger', 'parser', 'attribute_ruler', 'lemmatizer', 'entity_ruler', 'ner']
+
+========== CASE-SENSITIVITY EXPERIMENT ==========
+
+Case-sensitive ORDER_ID experiment
+  label            P      R     F1   gold
+  ORDER_ID     1.000  0.868  0.929    546
+  ERROR_CODE   1.000  1.000  1.000    267
+  EMAIL        1.000  1.000  1.000     98
+  DEVICE       1.000  1.000  1.000    881
+  MONEY        1.000  1.000  1.000    566
+
+Case-insensitive ORDER_ID recall: 1.0000
+Case-sensitive ORDER_ID recall:   0.8681
+Recall degradation: 0.1319
+
+MONEY error examples:
+PASS: Case-sensitivity experiment
+PASS: NER metrics saved
